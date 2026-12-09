@@ -1,0 +1,3 @@
+/* Tailwind's reset (preflight) plus its utilities, available for quick tweaks.
+   The site's own design lives in src/styles/site.css. */
+@import "tailwindcss";
