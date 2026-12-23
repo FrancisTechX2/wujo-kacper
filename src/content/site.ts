@@ -17,8 +17,9 @@ import { placeholder } from "@/lib/placeholder";
 export type Image = { src: string; width: number; height: number; alt: string };
 export type LinkItem = { label: string; href: string };
 
-const img = (width: number, height: number, label: string, alt = ""): Image => ({
-  src: placeholder(width, height, label),
+/** `seed` picks the stand-in illustration, e.g. "lesson-2" (see src/lib/placeholder.ts). */
+const img = (width: number, height: number, label: string, alt = "", seed?: string): Image => ({
+  src: placeholder(width, height, label, seed),
   width,
   height,
   alt,
@@ -46,21 +47,21 @@ export const header = {
       {
         heading: "Według rodzaju:",
         links: [
-          { label: "Artykuły", href: "/free-resources/", icon: img(32, 30, "") },
-          { label: "Notatki z książek", href: "/book-notes/", icon: img(32, 30, "") },
-          { label: "Filmy", href: "/videos/", icon: img(32, 30, "") },
-          { label: "Podcast", href: "/podcast/", icon: img(32, 30, "") },
-          { label: "Newsletter", href: "/newsletter/", icon: img(32, 30, "") },
+          { label: "Artykuły", href: "/free-resources/" },
+          { label: "Notatki z książek", href: "/book-notes/" },
+          { label: "Filmy", href: "/videos/" },
+          { label: "Podcast", href: "/podcast/" },
+          { label: "Newsletter", href: "/newsletter/" },
         ],
       },
       {
         heading: "Według tematu:",
         links: [
-          { label: "Wujo tłumaczy", href: "/topic-1/", icon: img(32, 30, "") },
-          { label: "Pogadajmy z Wujem", href: "/topic-2/", icon: img(32, 30, "") },
-          { label: "Misja: Egzamin", href: "/topic-3/", icon: img(32, 30, "") },
-          { label: "Nauka bez spiny", href: "/topic-4/", icon: img(32, 30, "") },
-          { label: "Wujo poleca", href: "/topic-5/", icon: img(32, 30, "") },
+          { label: "Wujo tłumaczy", href: "/topic-1/" },
+          { label: "Pogadajmy z Wujem", href: "/topic-2/" },
+          { label: "Misja: Egzamin", href: "/topic-3/" },
+          { label: "Nauka bez spiny", href: "/topic-4/" },
+          { label: "Wujo poleca", href: "/topic-5/" },
         ],
       },
     ],
@@ -80,13 +81,18 @@ export const hero = {
   showWaveEmoji: true,
   intro:
     "Nie musisz wiedzieć wszystkiego. Wystarczy, że chcesz spróbować. Korepetycje, kursy online i materiały edukacyjne, które pomagają zrozumieć więcej, uwierzyć w siebie i spokojniej podejść do nauki.",
-  portrait: img(464, 480, "Tu Twoje zdjęcie"),
+  /** The first button is the main action. */
+  buttons: [
+    { label: "Zapisz się na lekcje", href: "#classes" },
+    { label: "Zobacz materiały", href: "/free-resources/" },
+  ] as LinkItem[],
+  portrait: img(464, 480, "Tu Twoje zdjęcie", "", "desk-1"),
   feature: {
     logo: img(290, 60, "WUJO KACPER AKADEMIA", "Wujo Kacper Akademia"),
     lead: "Kursy i przygotowanie do egzaminów.",
     text: "Zadania, quizy, powtórki, plany nauki i praktyczne wskazówki. Przygotowanie egzaminacyjne bez niepotrzebnej presji.",
     button: { label: "Sprawdź", href: "/product/" },
-    image: img(504, 325, "Tu zdjęcie oferty", "Podgląd oferty"),
+    image: img(504, 325, "Tu zdjęcie oferty", "Podgląd oferty", "exam-0"),
   },
   pressLabel: "Pisali o mnie:",
   press: [
@@ -145,7 +151,7 @@ export const help = {
 // ------------------------------------------------------ Featured product
 
 export const featured = {
-  image: img(700, 700, "Tu zdjęcie", "Wujo Kacper"),
+  image: img(700, 700, "Tu zdjęcie", "Wujo Kacper", "calm-0"),
   title: "Wierzymy, że każdy może się nauczyć",
   paragraphs: [
     "Nie wierzymy w głupie pytania. Nie wierzymy w to, że jedna ocena określa możliwości człowieka. Nie wierzymy, że nauka musi wiązać się ze stresem i strachem.",
@@ -166,7 +172,7 @@ export const about = {
     "Rodzice mogą mieć pewność, że powierzają edukację swojego dziecka komuś kompetentnemu, odpowiedzialnemu i zaangażowanemu. Nie ma głupich pytań. Są tylko rzeczy, które możemy razem zrozumieć.",
   ],
   moreLink: { label: "Poznaj świat Wuja Kacpra", href: "/about/" },
-  photo: img(831, 1024, "Tu zdjęcie do sekcji „O mnie”", "Wujo Kacper"),
+  photo: img(831, 1024, "Tu zdjęcie do sekcji „O mnie”", "Wujo Kacper", "desk-0"),
   buttons: [
     { label: "Zapisz się na lekcje", href: "#classes" },
     { label: "Zajrzyj do sklepu", href: "#materials" },
@@ -183,11 +189,21 @@ export const classes = {
   titleLight: "Zapisz się na",
   title: "lekcje",
   more: { label: "Wszystkie lekcje", href: "/videos/" },
-  cards: Array.from({ length: 8 }, (_, i) => ({
-    title: `Nazwa zajęć ${i + 1}`,
+  // Sample lessons to show the client how the section reads; replace with the real offer.
+  cards: [
+    ["Matematyka bez spiny", "Klasy 4–6 · Indywidualnie · Online"],
+    ["Egzamin ósmoklasisty z matematyki", "Klasa 8 · Grupa do 4 osób · Online"],
+    ["Ułamki i procenty od podstaw", "Klasy 5–7 · Indywidualnie · Stacjonarnie"],
+    ["Język polski: wypracowania i lektury", "Klasy 6–8 · Indywidualnie · Online"],
+    ["Angielski na co dzień", "Klasy 4–8 · Grupa do 4 osób · Online"],
+    ["Geometria krok po kroku", "Klasy 6–8 · Indywidualnie · Online"],
+    ["Jak się uczyć, żeby się nauczyć", "Klasy 4–8 · Warsztaty grupowe · Stacjonarnie"],
+    ["Powtórka przed sprawdzianem", "Wszystkie klasy · Jednorazowo · Online"],
+  ].map(([title, meta], i) => ({
+    title,
     href: "/videos/example/",
-    image: img(900, 506, "Tu zdjęcie z zajęć"),
-    meta: "Data · Godzina · Miejsce",
+    image: img(900, 506, "Tu zdjęcie z zajęć", "", `lesson-${i}`),
+    meta,
   })) as CarouselCard[],
 };
 
@@ -195,11 +211,18 @@ export const materials = {
   id: "materials",
   titleLight: "Zajrzyj do",
   title: "sklepu",
-  cards: Array.from({ length: 5 }, (_, i) => ({
-    title: `Materiał lub produkt ${i + 1}`,
+  // Sample products to show the client how the shop reads; replace with the real ones.
+  cards: [
+    ["Tabliczka mnożenia w tydzień", "E-book z kartami pracy: siedem dni, siedem krótkich lekcji i trik na każdą trudną liczbę."],
+    ["Ułamki na talerzu", "Zeszyt ćwiczeń, w którym ułamki kroi się jak pizzę. Z rozwiązaniami dla rodzica."],
+    ["Plan powtórek do egzaminu ósmoklasisty", "Gotowy plan od września do maja, do wydrukowania i powieszenia nad biurkiem."],
+    ["Fiszki z matematyki", "Zestaw kart do wycięcia: wzory, definicje i przykłady na każdą stronę."],
+    ["Ułamki bez spiny: darmowy mini-kurs", "Pięć krótkich lekcji na maila. Film, karta pracy i jedno zadanie dziennie."],
+  ].map(([title, blurb], i) => ({
+    title,
     href: i === 4 ? "/free-course/" : "#",
-    image: img(884, 464, "Tu zdjęcie produktu"),
-    blurb: "Jedno zdanie o tym e-booku albo materiale i o tym, co dostaje kupujący.",
+    image: img(884, 464, "Tu zdjęcie produktu", "", `shop-${i}`),
+    blurb,
   })) as CarouselCard[],
 };
 
@@ -232,25 +255,25 @@ export const footer = {
       title: "Lekcje",
       blurb: "Korepetycje indywidualne i grupowe. Uczymy i tłumaczymy.",
       href: "#classes",
-      image: img(758, 672, "Zdjęcie produktu"),
+      image: img(758, 672, "Zdjęcie produktu", "", "lesson-0"),
     },
     {
       title: "Akademia",
       blurb: "Kursy i przygotowanie do egzaminów. Przygotowujemy do wyzwań.",
       href: "/product/",
-      image: img(379, 336, "Zdjęcie produktu"),
+      image: img(758, 672, "Zdjęcie produktu", "", "exam-0"),
     },
     {
       title: "Sklep",
       blurb: "E-booki, materiały i produkty edukacyjne. Dajemy narzędzia do nauki.",
       href: "#materials",
-      image: img(758, 672, "Zdjęcie produktu"),
+      image: img(758, 672, "Zdjęcie produktu", "", "shop-0"),
     },
     {
       title: "Strefa",
       blurb: "Społeczność, wyzwania i rozwój. Budujemy społeczność.",
       href: "/newsletter/",
-      image: img(379, 336, "Zdjęcie produktu"),
+      image: img(758, 672, "Zdjęcie produktu", "", "news-1"),
     },
   ],
   /** Remove any network you don't use. Available: YouTube, Instagram, LinkedIn, TikTok, X, Facebook. */

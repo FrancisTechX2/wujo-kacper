@@ -86,10 +86,11 @@ src/
     pages/            One component per subpage (text and images live here)
     shell/            Header, footer, newsletter band, cookie dialog
   lib/
-    fonts.ts          Brand fonts (Nunito Sans, Inter) via next/font
+    fonts.ts          Fonts (Besley, Source Serif 4, Inter) via next/font
     placeholder.ts    Generates the grey placeholder images
   styles/
-    site.css          The whole design: colour/size tokens, fonts, every section's styles
+    foundation.css    Design tokens and rules shared by the homepage and subpages
+    site.css          The homepage sections' styles
 public/
   theme/              Decorative scribbles, circles, arrows and wave backgrounds (original SVGs)
   images/             (create it) real photos go here
@@ -98,12 +99,13 @@ public/
 ### Styling
 
 Components use plain class names (`.home-hero__title`, `.help__card`, ...)
-defined in `src/styles/site.css`. Design tokens are at the top of that file:
+defined in `src/styles/site.css`. Design tokens are in `src/styles/foundation.css`
+(the rules for using them are in `DESIGN_RULES.md`):
 
 - Colours: `--color-primary` (blue), `--color-secondary` (orange),
   `--color-tertiary` (yellow), `--color-accent` (purple), backgrounds `--color-bg-*`,
   text `--color-fg-*`
-- Type: `--font-base` (Inter), `--font-heading` (Nunito Sans), `--text-*` sizes. Both fonts are free (SIL OFL), loaded in `src/lib/fonts.ts`
+- Type: `--font-heading` (Besley), `--font-base` (Source Serif 4, reading text), `--font-ui` (Inter, buttons/menus/forms), `--text-*` sizes. All are free (SIL OFL), loaded in `src/lib/fonts.ts`
 - Spacing and radii: `--space-*`, `--radius-*`
 
 Change a token once and it updates everywhere. Tailwind utility classes also

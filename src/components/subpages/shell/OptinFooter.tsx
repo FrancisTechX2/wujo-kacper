@@ -93,7 +93,7 @@ export function OptinFooter() {
                     </li>
                     <li data-astro-cid-jo6i4kqk="">
                       <Link href="/book-notes/" data-astro-cid-jo6i4kqk="">
-                        Notatki z książek
+                        Notatki z&nbsp;książek
                       </Link>
                     </li>
                   </ul>

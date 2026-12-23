@@ -18,16 +18,16 @@ export function ConsentBox() {
           </div>
           <div className="consent-box__body">
             <p>
-              Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+              Ta strona korzysta z plików cookies. Część z nich jest potrzebna, żeby strona w ogóle działała, a inne pomagają ją ulepszać.
             </p>
             <p>
-              Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+              Możesz zgodzić się na wszystkie, odrzucić te, które nie są niezbędne, albo wybrać kategorie poniżej.
             </p>
             <p>
-              Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+              Swój wybór możesz zmienić w każdej chwili, wracając do tych ustawień.
             </p>
             <p>
-              Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+              Więcej informacji znajdziesz w polityce cookies i polityce prywatności.
             </p>
             <ul className="consent-box__kinds">
               <li className="consent-kind">
@@ -40,7 +40,7 @@ export function ConsentBox() {
                   </span>
                 </div>
                 <p className="consent-kind__text">
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Potrzebne do działania strony, na przykład do zapamiętania twoich ustawień zgód. Nie da się ich wyłączyć.
                 </p>
               </li>
               <li className="consent-kind">
@@ -51,7 +51,7 @@ export function ConsentBox() {
                   <input className="consent-kind__switch" type="checkbox" role="switch" id="consent-f" data-kind="f" />
                 </div>
                 <p className="consent-kind__text">
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Zapamiętują drobne wybory, które ułatwiają korzystanie ze strony, i pozwalają wyświetlać osadzone filmy.
                 </p>
               </li>
               <li className="consent-kind">
@@ -62,7 +62,7 @@ export function ConsentBox() {
                   <input className="consent-kind__switch" type="checkbox" role="switch" id="consent-a" data-kind="a" />
                 </div>
                 <p className="consent-kind__text">
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Pomagają zrozumieć, które strony są odwiedzane najczęściej, żeby lepiej dopasować treści. Dane są zbierane zbiorczo.
                 </p>
               </li>
               <li className="consent-kind">
@@ -73,7 +73,7 @@ export function ConsentBox() {
                   <input className="consent-kind__switch" type="checkbox" role="switch" id="consent-m" data-kind="m" />
                 </div>
                 <p className="consent-kind__text">
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Pozwalają pokazywać treści i reklamy dopasowane do zainteresowań, także poza tą stroną.
                 </p>
               </li>
             </ul>

@@ -30,6 +30,13 @@ export function Hero() {
               ) : null}
             </h1>
             <p className="home-hero__intro">{hero.intro}</p>
+            <div className="home-hero__buttons">
+              {hero.buttons.map((button, index) => (
+                <a className={index === 0 ? "btn btn--primary" : "btn btn--outline"} href={button.href} key={button.label}>
+                  {button.label}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
 
@@ -46,7 +53,7 @@ export function Hero() {
             <p className="home-hero__feature-lead">{feature.lead}</p>
             <p>{feature.text}</p>
             <p className="home-hero__feature-cta">
-              <a className="btn btn--primary" href={feature.button.href}>
+              <a className="btn btn--outline" href={feature.button.href}>
                 {feature.button.label}
               </a>
             </p>

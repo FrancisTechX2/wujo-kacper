@@ -16,6 +16,10 @@ Two root layouts (route groups): `src/app/(site)/` is the homepage (content in `
 
 - Content: every string, link and image lives in `src/content/site.ts`. Components read from it; don't hardcode copy in components.
 - Components: `src/components/site/`, one file per section, named exports, PascalCase.
-- Styles: `src/styles/site.css` (plain BEM-style classes plus design tokens at the top). Tailwind v4 is available for small tweaks via `src/app/globals.css`.
+- Styles: `src/styles/site.css` (plain BEM-style classes). Design tokens and rules shared with the subpages live in `src/styles/foundation.css`. Tailwind v4 is available for small tweaks via `src/app/globals.css`.
 - Images: placeholders come from `src/lib/placeholder.ts`; real files go in `public/images/`. Plain `<img>` is allowed in `src/components/site/` and `src/components/sites/` (see `eslint.config.mjs`).
 - Before finishing a change, run `pnpm check` (lint + typecheck + build).
+
+## Team workflow
+
+Read `ROLES.md` first: the agent here is the **product engineer** and works alongside a **designer**. The designer's rules in `DESIGN_RULES.md` are binding for all visual work. Log progress and open questions in `HANDOFF.md` at the end of every session.

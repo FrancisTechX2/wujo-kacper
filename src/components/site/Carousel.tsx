@@ -1,22 +1,16 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 
 /**
- * Scroll positions that center each card in the track, clamped to the scroll
- * range. The first and last cards align to the track edges.
+ * Scroll positions that line each card up with the page's left margin (the
+ * track's inline padding), clamped to the scroll range.
  */
 function snapPositions(track: HTMLElement) {
   const max = track.scrollWidth - track.clientWidth;
-  const origin = track.getBoundingClientRect().left - track.scrollLeft;
   const items = Array.from(track.children);
-  return items.map((item, index) => {
-    if (index === 0) return 0;
-    if (index === items.length - 1) return max;
-    const rect = item.getBoundingClientRect();
-    const centered = rect.left - origin + rect.width / 2 - track.clientWidth / 2;
-    return Math.min(max, Math.max(0, centered));
-  });
+  const first = items[0]?.getBoundingClientRect().left ?? 0;
+  return items.map((item) => Math.min(max, item.getBoundingClientRect().left - first));
 }
 
 function nearestIndex(positions: number[], scrollLeft: number) {
@@ -40,14 +34,23 @@ type CarouselProps = {
 export function Carousel({ id, size, lightTitle, title, children, footer }: CarouselProps) {
   const trackRef = useRef<HTMLUListElement>(null);
 
-  // On load, scroll to the second card so the first one peeks in from the left.
+  // The arrow that has nowhere to go looks and reads as unavailable.
+  const [ends, setEnds] = useState({ start: true, end: false });
   useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
-    const positions = snapPositions(track);
-    if (positions.length > 2 && track.scrollLeft === 0) {
-      track.scrollTo({ left: positions[1], behavior: "instant" });
-    }
+    const update = () => {
+      const start = track.scrollLeft <= 1;
+      const end = track.scrollLeft >= track.scrollWidth - track.clientWidth - 1;
+      setEnds((prev) => (prev.start === start && prev.end === end ? prev : { start, end }));
+    };
+    const resize = new ResizeObserver(update);
+    resize.observe(track);
+    track.addEventListener("scroll", update, { passive: true });
+    return () => {
+      resize.disconnect();
+      track.removeEventListener("scroll", update);
+    };
   }, []);
 
   const step = (direction: -1 | 1) => {
@@ -72,9 +75,10 @@ export function Carousel({ id, size, lightTitle, title, children, footer }: Caro
             type="button"
             className="carousel__btn carousel__btn--prev"
             aria-label="Poprzednie"
+            aria-disabled={ends.start}
             onClick={() => step(-1)}
           />
-          <button type="button" className="carousel__btn" aria-label="Następne" onClick={() => step(1)} />
+          <button type="button" className="carousel__btn" aria-label="Następne" aria-disabled={ends.end} onClick={() => step(1)} />
         </div>
       </div>
       <div className="carousel__viewport">

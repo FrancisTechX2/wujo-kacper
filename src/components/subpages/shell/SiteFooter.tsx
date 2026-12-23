@@ -13,7 +13,7 @@ export function SiteFooter() {
           <ul className="products" data-astro-cid-jo6i4kqk="" aria-label="Produkty">
             <li className="products__item" data-astro-cid-jo6i4kqk="">
               <Link className="products__tile" href="/#classes" tabIndex={-1} aria-hidden="true" data-astro-cid-jo6i4kqk="">
-                <img width="758" height="672" style={{ "--w": "758px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(758, 672, "Tu zdjęcie")} />
+                <img width="758" height="672" style={{ "--w": "758px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(758, 672, "Tu zdjęcie", "learn-1")} />
               </Link>
               <h3 className="products__title" data-astro-cid-jo6i4kqk="">
                 <Link href="/#classes" data-astro-cid-jo6i4kqk="">
@@ -26,7 +26,7 @@ export function SiteFooter() {
             </li>
             <li className="products__item" data-astro-cid-jo6i4kqk="">
               <Link className="products__tile" href="/product/" tabIndex={-1} aria-hidden="true" data-astro-cid-jo6i4kqk="">
-                <img width="379" height="336" style={{ "--w": "379px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(379, 336, "Tu zdjęcie")} />
+                <img width="758" height="672" style={{ "--w": "758px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(758, 672, "Tu zdjęcie", "learn-2")} />
               </Link>
               <h3 className="products__title" data-astro-cid-jo6i4kqk="">
                 <Link href="/product/" data-astro-cid-jo6i4kqk="">
@@ -39,7 +39,7 @@ export function SiteFooter() {
             </li>
             <li className="products__item" data-astro-cid-jo6i4kqk="">
               <Link className="products__tile" href="/#materials" tabIndex={-1} aria-hidden="true" data-astro-cid-jo6i4kqk="">
-                <img width="758" height="672" style={{ "--w": "758px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(758, 672, "Tu zdjęcie")} />
+                <img width="758" height="672" style={{ "--w": "758px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(758, 672, "Tu zdjęcie", "learn-3")} />
               </Link>
               <h3 className="products__title" data-astro-cid-jo6i4kqk="">
                 <Link href="/#materials" data-astro-cid-jo6i4kqk="">
@@ -52,7 +52,7 @@ export function SiteFooter() {
             </li>
             <li className="products__item" data-astro-cid-jo6i4kqk="">
               <Link className="products__tile" href="/newsletter/" tabIndex={-1} aria-hidden="true" data-astro-cid-jo6i4kqk="">
-                <img width="379" height="336" style={{ "--w": "379px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(379, 336, "Tu zdjęcie")} />
+                <img width="758" height="672" style={{ "--w": "758px" } as CSSProperties} loading="lazy" data-astro-cid-jo6i4kqk="" alt="" src={placeholder(758, 672, "Tu zdjęcie", "learn-4")} />
               </Link>
               <h3 className="products__title" data-astro-cid-jo6i4kqk="">
                 <Link href="/newsletter/" data-astro-cid-jo6i4kqk="">
@@ -150,7 +150,7 @@ export function SiteFooter() {
                     </li>
                     <li data-astro-cid-jo6i4kqk="">
                       <Link href="/book-notes/" data-astro-cid-jo6i4kqk="">
-                        Notatki z książek
+                        Notatki z&nbsp;książek
                       </Link>
                     </li>
                   </ul>

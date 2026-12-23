@@ -3,6 +3,7 @@ import { fontVariables } from "@/lib/fonts";
 import { Behaviors } from "@/components/subpages/Behaviors";
 import { NotFoundPage } from "@/components/subpages/pages/NotFoundPage";
 import { SiteShell } from "@/components/subpages/SiteShell";
+import "@/styles/foundation.css";
 import "@/components/subpages/subpages.css";
 
 // 404 for any unknown URL. It renders outside both root layouts, so it brings

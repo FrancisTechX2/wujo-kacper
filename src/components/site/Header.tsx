@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { header, site, type Image, type LinkItem } from "@/content/site";
+import { header, site, type LinkItem } from "@/content/site";
+import { setBackgroundInert } from "@/lib/inert";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./icons";
 
 /** Desktop (>=1281px) shows the inline nav; below that the nav is a slide-in drawer. */
@@ -18,14 +19,13 @@ function NavLinks({ links, onNavigate }: { links: LinkItem[]; onNavigate: () => 
   ));
 }
 
-function DropdownList({ links }: { links: (LinkItem & { icon: Image })[] }) {
+function DropdownList({ links }: { links: LinkItem[] }) {
   return (
     <ul className="mega__list">
       {links.map((link) => (
         <li key={link.label}>
           <a href={link.href}>
-            <img src={link.icon.src} alt="" width={link.icon.width} height={link.icon.height} />
-            <span>{link.label}</span>
+            {link.label}
           </a>
         </li>
       ))}
@@ -42,6 +42,7 @@ export function Header() {
   const megaItem = useRef<HTMLLIElement>(null);
 
   const setNav = useCallback((open: boolean) => {
+    setBackgroundInert(open);
     setNavOpen(open);
     if (!open) setMegaOpen(false);
   }, []);
@@ -78,6 +79,7 @@ export function Header() {
       document.removeEventListener("click", onClick);
       document.removeEventListener("keydown", onKeyDown);
       document.documentElement.classList.remove("nav-open");
+      setBackgroundInert(false);
     };
   }, [setNav]);
 

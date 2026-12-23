@@ -14,14 +14,14 @@ export function BookNotePage() {
             <div className="page-hero__text" data-astro-cid-75ysl5lo="">
               <p className="page-hero__chips" data-astro-cid-75ysl5lo="">
                 <Link className="chip chip--accent" href="/book-notes/" data-astro-cid-75ysl5lo="">
-                  Notatki z książek
+                  Notatki z&nbsp;książek
                 </Link>
                 <a className="chip chip--tertiary" href="#" data-astro-cid-75ysl5lo="">
                   Wujo tłumaczy
                 </a>
               </p>
               <h1 className="page-hero__title" data-astro-cid-75ysl5lo="">
-                Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                Atomowe nawyki – James Clear
               </h1>
               <div className="page-hero__meta" data-astro-cid-75ysl5lo="">
                 <img className="page-hero__avatar" width="60" height="60" loading="lazy" data-astro-cid-75ysl5lo="" alt="" src={placeholder(60, 60, "")} />
@@ -32,7 +32,7 @@ export function BookNotePage() {
                   /
                 </span>
                 <time dateTime="2021-08-25T12:13:25.000Z" data-astro-cid-75ysl5lo="">
-                  1 stycznia 2025
+                  25 sierpnia 2021
                 </time>
                 <span aria-hidden="true" data-astro-cid-75ysl5lo="">
                   /
@@ -60,7 +60,7 @@ export function BookNotePage() {
               </div>
             </div>
             <div className="book-cover" data-astro-cid-7mgcjfgi="">
-              <img width="640" height="965" className="astro-7mgcjfgi" loading="eager" fetchPriority="high" data-astro-cid-7mgcjfgi="" alt="" src={placeholder(640, 965, "Tu zdjęcie")} />
+              <img width="640" height="965" className="astro-7mgcjfgi" loading="eager" fetchPriority="high" data-astro-cid-7mgcjfgi="" alt="" src={placeholder(640, 965, "Tu zdjęcie", "book-1")} />
             </div>
           </div>
         </section>
@@ -70,404 +70,407 @@ export function BookNotePage() {
               <div className="prose">
                 <p>
                   <a href="#" target="_blank" rel="noopener">
-                    Nagłówek tej sekcji
+                    Książka w trzech zdaniach
                   </a>
                 </p>
                 <figure className="embed embed--video">
-                  <iframe loading="lazy" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ece5e1;color:#54505b;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
+                  <iframe loading="lazy" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ddd0bf;color:#47414d;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
                 </figure>
-                <h2 id="">
-                  Tu wpisz nagłówek sekcji
+                <h2 id="najwazniejsze-mysli">
+                  Najważniejsze myśli
                 </h2>
                 <ol>
                   <li>
-                    Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                    Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                   </li>
                   <li>
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                    Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                   </li>
                   <li>
-                    Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty.
                   </li>
                 </ol>
-                <h2 id="">
-                  Tytuł artykułu
+                <h2 id="nowa-psychologia-sukcesu-carol-s-dweck">
+                  Nowa psychologia sukcesu – Carol S. Dweck
                 </h2>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek.
                 </p>
-                <h2 id="">
-                  Nagłówek tej sekcji
+                <h2 id="co-zmienila-w-mojej-pracy">
+                  Co zmieniła w mojej pracy
                 </h2>
                 <p>
-                  {"Wyjaśnij to prostymi słowami, tak jak na zajęciach. "}
+                  {"Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. "}
                   <a href="#">
                     Zobacz więcej
                   </a>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  {" "}
+                  Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu.
                 </p>
                 <ul>
                   <li>
-                    Ten akapit to miejsce na Twoje doświadczenia.
+                    Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                   </li>
                   <li>
-                    Napisz, co czytelnik może zrobić od razu po lekturze.
+                    Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia.
                   </li>
                   <li>
-                    Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                    Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu.
                   </li>
                   <li>
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów.
                   </li>
                 </ul>
-                <h2 id="">
-                  Tytuł wpisu albo materiału
+                <h2 id="jak-mowic-zeby-dzieci-nas-sluchaly-adele-faber-elaine-mazlish">
+                  Jak mówić, żeby dzieci nas słuchały – Adele Faber, Elaine Mazlish
                 </h2>
                 <ul>
                   <li>
-                    Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                    To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce.
                   </li>
                   <li>
-                    Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty.
                   </li>
                   <li>
-                    Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                    James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                   </li>
                   <li>
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                    Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty.
                   </li>
                 </ul>
-                <h2 id="">
-                  Nagłówek tej sekcji
+                <h2 id="dla-kogo-jest-ta-ksiazka">
+                  Dla kogo jest ta książka
                 </h2>
                 <blockquote>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </blockquote>
                 <blockquote>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </blockquote>
                 <blockquote>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę.
                 </blockquote>
-                <h2 id="">
-                  Nagłówek sekcji
+                <h2 id="wiecej-notatek">
+                  Więcej notatek
                 </h2>
-                <h3 id="">
-                  Nagłówek tej sekcji
+                <h3>
+                  Gdzie ją znaleźć
                 </h3>
                 <blockquote>
                   <em>
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu.
                   </em>
                 </blockquote>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia.
                 </p>
-                <h3 id="">
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach
+                <h3>
+                  Nigdy dwa razy pod rząd
                 </h3>
                 <p>
-                  {"Wyjaśnij to prostymi słowami, "}
+                  {"To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. "}
                   <strong>
-                    tak jak na zajęciach. Możesz tu
+                    Mały Książę – Antoine de Saint-Exupéry
                   </strong>
-                  podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  {" "}
+                  Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu.
                 </p>
                 <ol>
                   <li>
                     <strong>
-                      {"Tu krótki tekst "}
+                      {"Telefon w drugim pokoju "}
                     </strong>
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                    {" "}
+                    Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                   </li>
                   <li>
                     <strong>
-                      Tu krótki tekst
+                      Dwadzieścia pięć minut nauki, pięć minut przerwy
                     </strong>
-                    {" Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów."}
+                    {" Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”."}
                   </li>
                   <li>
                     <strong>
-                      Krótki tekst
+                      Jedno zadanie naraz
                     </strong>
-                    {" Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach."}
+                    {" Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę."}
                   </li>
                   <li>
                     <strong>
-                      Tytuł wpisu albo materiału
+                      Hobbit, czyli tam i z powrotem – J.R.R. Tolkien
                     </strong>
-                    {" Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze."}
+                    {" Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu."}
                   </li>
                 </ol>
-                <h3 id="">
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię
+                <h3>
+                  Co biorę na zajęcia
                 </h3>
                 <blockquote>
                   <em>
-                    Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                   </em>
                 </blockquote>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </p>
                 <blockquote>
                   <em>
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                   </em>
                 </blockquote>
-                <h3 id="">
-                  Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                <h3>
+                  Dzieci z Bullerbyn – Astrid Lindgren
                 </h3>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu.
                 </p>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek.
                 </p>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu.
                 </p>
                 <blockquote>
                   <em>
-                    Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                   </em>
                 </blockquote>
-                <h3 id="">
-                  Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                <h3>
+                  Ania z Zielonego Wzgórza – Lucy Maud Montgomery
                 </h3>
                 <p>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów.
                 </p>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty.
                 </p>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </p>
                 <ul>
                   <li>
-                    Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę.
                   </li>
                   <li>
-                    Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu.
                   </li>
                   <li>
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                    Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                   </li>
                 </ul>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu.
                 </p>
                 <ul>
                   <li>
-                    Napisz, co czytelnik może zrobić od razu po lekturze.
+                    Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów.
                   </li>
                   <li>
-                    Krótko podsumuj najważniejszą myśl.
+                    To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce.
                   </li>
                   <li>
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu.
                   </li>
                   <li>
-                    Tu krótki tekst
+                    Powtórka po jednym dniu
                   </li>
                   <li>
-                    Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty.
                   </li>
                   <li>
-                    Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                   </li>
                 </ul>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym.
                 </p>
                 <blockquote>
                   <em>
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek.
                   </em>
                 </blockquote>
                 <blockquote>
                   <em>
-                    Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                    Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę.
                   </em>
                 </blockquote>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                  Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
                   <em>
-                    Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek.
                   </em>
                 </p>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                 </p>
                 <blockquote>
                   <em>
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                    Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów.
                   </em>
                 </blockquote>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                 </p>
                 <p>
                   <strong>
-                    Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym.
                   </strong>
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia.
                 </p>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce.
                 </p>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę.
                 </p>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia.
                 </p>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                 </p>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu.
                 </p>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym.
                 </p>
                 <p>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </p>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce.
                 </p>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być. Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty.
                 </p>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </p>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi.
                 </p>
                 <p>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu.
                 </p>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                 </p>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”. Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                  Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu. Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce. Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu.
                 </p>
                 <blockquote>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę.
                 </blockquote>
                 <p>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów. Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek. Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być.
                 </p>
                 <p>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę. Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. Złe nawyki łatwiej przerwać, kiedy uczynimy je niewidocznymi, nieatrakcyjnymi i trudnymi. Śledzenie nawyków, na przykład krzyżyki w kalendarzu, daje małą satysfakcję każdego dnia. Zasada „nigdy dwa razy pod rząd” pomaga wrócić na tor po gorszym dniu.
                 </p>
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  Co z tego biorę na zajęcia: małe kroki, codzienność i zauważanie postępów. To dobra lektura dla starszych uczniów i dla rodziców, którzy chcą pomóc dziecku w regularnej nauce.
                 </p>
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                  Czyta się szybko, a przykłady z życia sprawiają, że łatwo zastosować je od razu. Atomowe nawyki to książka o tym, jak małe zmiany dają duże efekty. James Clear pokazuje, że poprawa o jeden procent dziennie po roku daje ogromną różnicę. Najważniejsza myśl: nie wznosimy się do poziomu naszych celów, tylko opadamy do poziomu naszych systemów.
                 </p>
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Autor proponuje cztery prawa zmiany zachowania: uczyń to oczywistym, atrakcyjnym, łatwym i satysfakcjonującym. Zasada dwóch minut mówi, że nowy nawyk na początku powinien zajmować mniej niż dwie minuty. Zamiast „będę się uczyć godzinę dziennie” lepiej zacząć od „otworzę zeszyt i przeczytam jedno zadanie”.
                 </p>
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  Łączenie nawyków polega na doklejeniu nowego zachowania do starego: po umyciu zębów powtarzam pięć słówek.
                 </p>
                 <ul>
                   <li>
                     <Link href="/book-notes/example/">
-                      Tu wpisz nagłówek sekcji
+                      Pułapki myślenia – Daniel Kahneman
                     </Link>
-                    {" Dodaj konkretny przykład albo krótką historię."}
+                    {" Clear dużo pisze o tożsamości: zamiast skupiać się na wyniku, warto myśleć o tym, kim chcemy być."}
                   </li>
                   <li>
                     <Link href="/book-notes/example/">
-                      Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                      Atomowe nawyki – James Clear
                     </Link>
-                    {" Możesz tu podać liczby, wyniki albo opinie kursantów."}
+                    {" Uczeń, który mówi „jestem osobą, która codziennie czyta”, ma łatwiej niż ten, który tylko chce przeczytać lekturę."}
                   </li>
                 </ul>
                 <p>
-                  {"Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. "}
+                  {"Otoczenie ma większy wpływ niż silna wola. Telefon w drugim pokoju to połowa sukcesu. "}
                   <a href="#" target="_blank" rel="noopener">
-                    Tu wpisz nagłówek sekcji
+                    Książka w trzech zdaniach
                   </a>
                   .
                 </p>
@@ -485,7 +488,7 @@ export function BookNotePage() {
                 </span>
               </p>
               <p className="subscribe-card__blurb" data-astro-cid-ang57ost="">
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Krótkie wyjaśnienia, triki, ciekawostki i mini-lekcje, prosto na maila. Nauka bez spiny.
               </p>
               <form className="subscribe-form subscribe-form--stacked subscribe-form--light" method="post" data-subscribe="" data-astro-cid-7u2mu3qg="">
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" className="subscribe-form__hp" aria-hidden="true" data-astro-cid-7u2mu3qg="" />
@@ -501,7 +504,7 @@ export function BookNotePage() {
                 <p className="subscribe-form__status" role="status" aria-live="polite" data-astro-cid-7u2mu3qg="" />
               </form>
               <p className="subscribe-card__note" data-astro-cid-ang57ost="">
-                {"Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. "}
+                {"Możesz się wypisać w każdej chwili. Zapisując się, akceptujesz "}
                 <Link href="/privacy-policy/" data-astro-cid-ang57ost="">
                   politykę prywatności
                 </Link>
@@ -509,39 +512,39 @@ export function BookNotePage() {
               </p>
             </aside>
             <div className="book-toc" data-astro-cid-7mgcjfgi="">
-              <nav className="toc" data-astro-cid-p33bl5ka="" aria-label="Link">
+              <nav className="toc" data-astro-cid-p33bl5ka="" aria-label="Spis treści">
                 <p className="toc__title" data-astro-cid-p33bl5ka="">
                   W tym artykule:
                 </p>
                 <ol className="toc__list" data-astro-cid-p33bl5ka="">
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#the-book-in-3-sentences" data-astro-cid-p33bl5ka="">
-                      Tu wpisz nagłówek sekcji
+                    <a href="#najwazniejsze-mysli" data-astro-cid-p33bl5ka="">
+                      Najważniejsze myśli
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#impressions" data-astro-cid-p33bl5ka="">
-                      Czytaj dalej
+                    <a href="#nowa-psychologia-sukcesu-carol-s-dweck" data-astro-cid-p33bl5ka="">
+                      Nowa psychologia sukcesu – Carol S. Dweck
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#who-should-read-it" data-astro-cid-p33bl5ka="">
-                      Nagłówek tej sekcji
+                    <a href="#co-zmienila-w-mojej-pracy" data-astro-cid-p33bl5ka="">
+                      Co zmieniła w mojej pracy
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#how-the-book-changed-me" data-astro-cid-p33bl5ka="">
-                      Tu wpisz nagłówek sekcji
+                    <a href="#jak-mowic-zeby-dzieci-nas-sluchaly-adele-faber-elaine-mazlish" data-astro-cid-p33bl5ka="">
+                      Jak mówić, żeby dzieci nas słuchały – Adele Faber, Elaine Mazlish
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#my-top-3-quotes" data-astro-cid-p33bl5ka="">
-                      Zobacz więcej
+                    <a href="#dla-kogo-jest-ta-ksiazka" data-astro-cid-p33bl5ka="">
+                      Dla kogo jest ta książka
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#summary-notes" data-astro-cid-p33bl5ka="">
-                      Zobacz więcej
+                    <a href="#wiecej-notatek" data-astro-cid-p33bl5ka="">
+                      Więcej notatek
                     </a>
                   </li>
                 </ol>
@@ -549,35 +552,35 @@ export function BookNotePage() {
             </div>
           </div>
         </div>
-        <section className="author-box" data-astro-cid-hbs4ykhd="" aria-label="Link">
+        <section className="author-box" data-astro-cid-hbs4ykhd="" aria-label="O autorze">
           <div className="author-box__inner" data-astro-cid-hbs4ykhd="">
             <div className="author-box__who" data-astro-cid-hbs4ykhd="">
-              <img className="author-box__avatar" width="200" height="200" loading="lazy" data-astro-cid-hbs4ykhd="" alt="" src={placeholder(200, 200, "Tu zdjęcie")} />
+              <img className="author-box__avatar" width="200" height="200" loading="lazy" data-astro-cid-hbs4ykhd="" alt="" src={placeholder(200, 200, "Tu zdjęcie", "book-2")} />
               <p className="author-box__name" data-astro-cid-hbs4ykhd="">
                 Wujo Kacper
               </p>
             </div>
             <div className="author-box__about" data-astro-cid-hbs4ykhd="">
               <p className="author-box__bio" data-astro-cid-hbs4ykhd="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Przyjazny przewodnik po świecie wiedzy. Tłumaczy trudne zagadnienia na kilka sposobów, nie zawstydza, kiedy ktoś czegoś nie rozumie, i pomaga przygotować się do egzaminów bez niepotrzebnego straszenia.
               </p>
               <ul className="author-box__links" data-astro-cid-hbs4ykhd="">
                 <li data-astro-cid-hbs4ykhd="">
-                  <Link href="/" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <Link href="/" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Strona Wuja Kacpra">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0c2.5-2.4 3.75-5.4 3.75-9S14.5 5.4 12 3m0 18c-2.5-2.4-3.75-5.4-3.75-9S9.5 5.4 12 3M3.5 9h17m-17 6h17" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" data-astro-cid-hbs4ykhd="" />
                     </svg>
                   </Link>
                 </li>
                 <li data-astro-cid-hbs4ykhd="">
-                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="X">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4zm-1.2 17.9h1.9L7.1 4.2H5.1l11.9 16z" fill="currentColor" data-astro-cid-hbs4ykhd="" />
                     </svg>
                   </a>
                 </li>
                 <li data-astro-cid-hbs4ykhd="">
-                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Instagram">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-3.2 1.7-4.8 4.9-4.9 1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z" fill="currentColor" data-astro-cid-hbs4ykhd="" />
                     </svg>
@@ -615,12 +618,12 @@ export function BookNotePage() {
               <li data-astro-cid-7mgcjfgi="">
                 <article className="book-card book-card--related" data-astro-cid-6d63ocnr="">
                   <div className="book-card__cover" data-astro-cid-6d63ocnr="">
-                    <img width="360" height="575" className="astro-6d63ocnr" loading="lazy" decoding="async" data-astro-cid-6d63ocnr="" alt="" src={placeholder(360, 575, "Tu zdjęcie")} />
+                    <img width="360" height="575" className="astro-6d63ocnr" loading="lazy" decoding="async" data-astro-cid-6d63ocnr="" alt="" src={placeholder(360, 575, "Tu zdjęcie", "book-3")} />
                   </div>
                   <div className="book-card__body" data-astro-cid-6d63ocnr="">
                     <h3 className="book-card__title" data-astro-cid-6d63ocnr="">
                       <Link href="/book-notes/example/" data-astro-cid-6d63ocnr="">
-                        Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                        Nowa psychologia sukcesu – Carol S. Dweck
                       </Link>
                     </h3>
                     <span className="book-card__more" aria-hidden="true" data-astro-cid-6d63ocnr="">
@@ -632,12 +635,12 @@ export function BookNotePage() {
               <li data-astro-cid-7mgcjfgi="">
                 <article className="book-card book-card--related" data-astro-cid-6d63ocnr="">
                   <div className="book-card__cover" data-astro-cid-6d63ocnr="">
-                    <img width="360" height="542" className="astro-6d63ocnr" loading="lazy" decoding="async" data-astro-cid-6d63ocnr="" alt="" src={placeholder(360, 542, "Tu zdjęcie")} />
+                    <img width="360" height="542" className="astro-6d63ocnr" loading="lazy" decoding="async" data-astro-cid-6d63ocnr="" alt="" src={placeholder(360, 542, "Tu zdjęcie", "book-4")} />
                   </div>
                   <div className="book-card__body" data-astro-cid-6d63ocnr="">
                     <h3 className="book-card__title" data-astro-cid-6d63ocnr="">
                       <Link href="/book-notes/example/" data-astro-cid-6d63ocnr="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Jak mówić, żeby dzieci nas słuchały – Adele Faber, Elaine Mazlish
                       </Link>
                     </h3>
                     <span className="book-card__more" aria-hidden="true" data-astro-cid-6d63ocnr="">
@@ -649,12 +652,12 @@ export function BookNotePage() {
               <li data-astro-cid-7mgcjfgi="">
                 <article className="book-card book-card--related" data-astro-cid-6d63ocnr="">
                   <div className="book-card__cover" data-astro-cid-6d63ocnr="">
-                    <img width="360" height="556" className="astro-6d63ocnr" loading="lazy" decoding="async" data-astro-cid-6d63ocnr="" alt="" src={placeholder(360, 556, "Tu zdjęcie")} />
+                    <img width="360" height="556" className="astro-6d63ocnr" loading="lazy" decoding="async" data-astro-cid-6d63ocnr="" alt="" src={placeholder(360, 556, "Tu zdjęcie", "book-5")} />
                   </div>
                   <div className="book-card__body" data-astro-cid-6d63ocnr="">
                     <h3 className="book-card__title" data-astro-cid-6d63ocnr="">
                       <Link href="/book-notes/example/" data-astro-cid-6d63ocnr="">
-                        Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię
+                        Siła nawyku – Charles Duhigg
                       </Link>
                     </h3>
                     <span className="book-card__more" aria-hidden="true" data-astro-cid-6d63ocnr="">

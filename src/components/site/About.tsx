@@ -34,8 +34,8 @@ export function About() {
       <div className="about__links">
         <hr />
         <div className="about__buttons">
-          {about.buttons.map((button) => (
-            <a className="btn btn--primary" href={button.href} key={button.label}>
+          {about.buttons.map((button, index) => (
+            <a className={index === 0 ? "btn btn--primary" : "btn btn--outline"} href={button.href} key={button.label}>
               {button.label}
             </a>
           ))}

@@ -44,17 +44,17 @@ export function FreeCoursePage() {
               </div>
             </div>
             <div className="optin__media" data-astro-cid-watl7xmf="">
-              <img width="750" height="750" className="astro-watl7xmf" loading="eager" fetchPriority="high" data-astro-cid-watl7xmf="" alt="" src={placeholder(750, 750, "Tu zdjęcie")} />
+              <img width="750" height="750" className="astro-watl7xmf" loading="eager" fetchPriority="high" data-astro-cid-watl7xmf="" alt="" src={placeholder(750, 750, "Tu zdjęcie", "math-1")} />
             </div>
           </div>
         </section>
         <section className="optin-more" data-astro-cid-lgouxxzf="">
           <div className="prose">
             <p>
-              Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+              Darmowy mini-kurs „Ułamki bez spiny” to pięć krótkich lekcji, które przychodzą na maila przez pięć dni. Każda lekcja to jeden film, jedna karta pracy i jedno zadanie na rozgrzewkę. Zaczynamy od tego, czym w ogóle jest ułamek, a kończymy na zadaniach tekstowych.
             </p>
             <p>
-              Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+              Wystarczy dziesięć minut dziennie. Kurs jest dla uczniów klas czwartych do szóstych, ale starsi też coś z niego wyniosą. Rodzice mogą przerabiać lekcje razem z dzieckiem.
             </p>
           </div>
           <div className="optin-more__form" data-astro-cid-lgouxxzf="">
@@ -84,77 +84,77 @@ export function FreeCoursePage() {
         </section>
         <section className="optin-more" data-astro-cid-lgouxxzf="">
           <div className="prose">
-            <h2 id="">
-              Nagłówek sekcji
+            <h2>
+              Od czego zacząć
             </h2>
             <p>
-              Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+              Nie musisz niczego instalować. Wszystko działa w przeglądarce. Zapisz się, a pierwsza lekcja przyjdzie od razu. Darmowy mini-kurs „Ułamki bez spiny” to pięć krótkich lekcji, które przychodzą na maila przez pięć dni.
             </p>
-            <h3 id="">
-              Tytuł artykułu
+            <h3>
+              Ułamki zwykłe w siedem minut
             </h3>
-            <h2 id="">
-              Tytuł wpisu albo materiału
+            <h2>
+              Dodawanie ułamków o różnych mianownikach
             </h2>
             <p>
-              Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+              Każda lekcja to jeden film, jedna karta pracy i jedno zadanie na rozgrzewkę.
             </p>
-            <h2 id="">
-              Dłuższy nagłówek, który opisuje tę sekcję
+            <h2>
+              Skąd się bierze wzór na pole trójkąta
             </h2>
             <p>
-              Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+              Zaczynamy od tego, czym w ogóle jest ułamek, a kończymy na zadaniach tekstowych.
             </p>
-            <h2 id="">
-              Dłuższy nagłówek, który opisuje tę sekcję
+            <h2>
+              Procenty: trzy typy zadań, które musisz znać
             </h2>
             <p>
-              Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+              Wystarczy dziesięć minut dziennie. Kurs jest dla uczniów klas czwartych do szóstych, ale starsi też coś z niego wyniosą.
             </p>
-            <h2 id="">
-              Nagłówek tej sekcji
+            <h2>
+              Najczęstsze błędy
             </h2>
             <p>
-              Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+              Rodzice mogą przerabiać lekcje razem z dzieckiem. Nie musisz niczego instalować. Wszystko działa w przeglądarce.
             </p>
-            <h2 id="">
-              Dłuższy nagłówek, który opisuje tę sekcję
+            <h2>
+              Twierdzenie Pitagorasa na prostych przykładach
             </h2>
             <p>
-              Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+              Zapisz się, a pierwsza lekcja przyjdzie od razu. Darmowy mini-kurs „Ułamki bez spiny” to pięć krótkich lekcji, które przychodzą na maila przez pięć dni.
             </p>
           </div>
         </section>
         <section className="optin-more" data-astro-cid-lgouxxzf="">
           <h2 className="optin-more__heading" data-astro-cid-lgouxxzf="">
-            Nagłówek
+            Krok po kroku
           </h2>
           <div className="prose">
             <ul>
               <li>
                 <strong>
-                  Tytuł wpisu albo materiału
+                  Równania z jedną niewiadomą krok po kroku
                 </strong>
-                {" Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię."}
+                {" Każda lekcja to jeden film, jedna karta pracy i jedno zadanie na rozgrzewkę. Zaczynamy od tego, czym w ogóle jest ułamek, a kończymy na zadaniach tekstowych."}
               </li>
               <li>
                 <strong>
-                  Tu wpisz
+                  Kolejność wykonywania działań, czyli umowa, a nie złośliwość
                 </strong>
-                {" kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda."}
+                {" Wystarczy dziesięć minut dziennie. Kurs jest dla uczniów klas czwartych do szóstych, ale starsi też coś z niego wyniosą."}
               </li>
               <li>
                 <strong>
-                  Tytuł wpisu albo materiału
+                  Liczby ujemne na termometrze
                 </strong>
-                {" Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów."}
+                {" Rodzice mogą przerabiać lekcje razem z dzieckiem. Nie musisz niczego instalować. Wszystko działa w przeglądarce. Zapisz się, a pierwsza lekcja przyjdzie od razu."}
               </li>
             </ul>
             <p>
-              Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+              Darmowy mini-kurs „Ułamki bez spiny” to pięć krótkich lekcji, które przychodzą na maila przez pięć dni.
             </p>
-            <h3 id="">
-              Dłuższy nagłówek, który opisuje tę sekcję
+            <h3>
+              Proporcje i skala mapy
             </h3>
           </div>
           <div className="optin-more__form" data-astro-cid-lgouxxzf="">

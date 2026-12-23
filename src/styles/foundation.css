@@ -1,0 +1,224 @@
+/*
+ * Shared by the homepage (site.css) and the subpages (subpages.css): design
+ * tokens plus the few rules that must behave the same everywhere.
+ * The reasoning behind the values is in DESIGN_RULES.md.
+ */
+
+:root {
+  /* Accents: always carry ink text (--color-fg-1), never white. */
+  --color-primary: #3ba6c9;
+  --color-secondary: #e27a4e;
+  --color-tertiary: #e8b341;
+  --color-accent: #a78bdc;
+  --color-accent-2: #58ae69;
+  /* Paper: 1 = page and raised cards, 2 = bands and cards, 3 = decoration, 4 = lines and placeholders. */
+  --color-bg-1: #fffdf9;
+  --color-bg-2: #f4ece0;
+  --color-bg-3: #e9dfd1;
+  --color-bg-4: #ddd0bf;
+  /* Ink: every step passes WCAG AA for small text on bg-1 and bg-2. */
+  --color-fg-1: #1a1520;
+  --color-fg-2: #47414d;
+  --color-fg-3: #5c5661;
+  --color-fg-4: #68616c;
+
+  --font-heading: var(--font-besley), "Rockwell", Georgia, serif;
+  --font-base: var(--font-source-serif), Georgia, "Times New Roman", serif;
+  --font-ui: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --text-x-small: clamp(14px, .875rem + ((1vw - 3.2px) * .227), 1rem);
+  --text-small: clamp(1.0625rem, 1.0625rem + ((1vw - .2rem) * .227), 1.1875rem);
+  --text-medium: clamp(1.125rem, 1.125rem + ((1vw - .2rem) * .455), 1.375rem);
+  --text-large: clamp(1.5rem, 1.5rem + ((1vw - .2rem) * 1.6), 2.25rem);
+  --text-x-large: clamp(1.875rem, 1.875rem + ((1vw - .2rem) * 2.9), 3.375rem);
+  --text-xx-large: clamp(2.25rem, 2.25rem + ((1vw - .2rem) * 3.4), 4.5rem);
+  --leading-tiny: 1.1;
+  --leading-small: 1.25;
+  --leading-medium: 1.4;
+  --leading-normal: 1.6;
+  --tracking-heading: -.015em;
+
+  --space-x-small: clamp(.5rem, 1.5vw, 1rem);
+  --space-small: clamp(.75rem, 2vw, 1.5rem);
+  --space-medium: clamp(1rem, 2.5vw, 2rem);
+  --space-large: clamp(1.25rem, 4vw, 3rem);
+  --space-x-large: clamp(1.5rem, 6.5vw, 4rem);
+  --space-xx-large: clamp(2rem, 7.5vw, 6rem);
+  --space-giant: clamp(2.5rem, 7vw, 6rem);
+
+  --radius-card: 14px;
+  --radius-card-inner: 10px;
+  --radius-image: 8px;
+  --radius-pill: 9999px;
+
+  --shadow-deep: 12px 12px 50px #0006;
+  --shadow-soft: 0 12px 40px #1a15201f;
+  --shadow-card: 0 32px 56px -20px #a48c6e73;
+  --shadow-card-sidebar: 0 24px 44px -18px #a48c6e73;
+  --shadow-book: 0 25px 30px -10px #cdbda8;
+  --shadow-lift: 0 16px 24px -14px #7d674c8c;
+
+  --container-band: 1440px;
+  --container-wide: 1200px;
+  --container-header: 1248px;
+  --container-content: 700px;
+  --sidebar-width: 374px;
+  --column-gap: 48px;
+  --gutter: var(--space-large);
+
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --transition-ui: color .18s ease, background-color .18s ease, border-color .18s ease, fill .18s ease,
+    opacity .18s ease, box-shadow .2s var(--ease-out), transform .2s var(--ease-out);
+  /* Hover movement. Zeroed below for touch screens and reduced motion. */
+  --hover-lift: -4px;
+  --hover-scale: 1.05;
+  --hover-zoom: 1.03;
+  --hover-nudge: 5px;
+}
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  :root {
+    --hover-lift: 0px;
+    --hover-scale: 1;
+    --hover-zoom: 1;
+    --hover-nudge: 0px;
+  }
+}
+
+/* Inter is for things you operate or scan; serif is for things you read. */
+.btn,
+.link-arrow,
+.site-header,
+.site-footer__main,
+.press__label,
+.subscribe-form,
+.subscribe-band__reviews,
+.subscribe-band__note,
+form,
+.chip,
+.filter-chips,
+.pagination,
+.video-cats,
+.episodes__filter,
+.podcast-box__platforms,
+.year-select,
+.platform-btn,
+.youtube-band__btn,
+.yt-box__button,
+[class*="__date"],
+[class*="__meta"],
+[class*="__more"] {
+  font-family: var(--font-ui);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+main iframe {
+  border-radius: var(--radius-image);
+}
+
+.link-arrow:after {
+  transition: transform .2s var(--ease-out);
+}
+
+.btn:active,
+.subscribe-form__button:active,
+.carousel__btn:active {
+  transform: scale(.97);
+}
+
+/* Header menu and footer: same markup on the homepage and subpages, so the
+   shared look lives here. The longer selectors outrank the per-page rules. */
+#mega-menu .mega__list a {
+  margin: 0;
+  padding: 8px 0;
+  font-size: 18px;
+  border-radius: 0;
+}
+#mega-menu .mega__list a:hover {
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#mega-menu .mega__list {
+  margin-top: var(--space-x-small);
+}
+#mega-menu .mega__all {
+  margin-top: var(--space-x-small);
+  padding: 0;
+}
+#mega-menu .mega__all a {
+  font-size: 18px;
+}
+
+@media (width >= 1281px) {
+  #mega-menu .mega__panel {
+    padding: 28px 48px 40px;
+  }
+}
+
+@media (width <= 1280px) {
+  .site-header .site-nav .site-nav__content {
+    align-items: stretch;
+    gap: 0;
+    padding-top: 64px;
+  }
+  .site-header .site-nav .site-nav__list {
+    align-items: stretch;
+    gap: 0;
+  }
+  .site-header .site-nav .site-nav__list > li {
+    border-bottom: 1px solid var(--color-bg-4);
+  }
+  .site-header .site-nav .site-nav__link {
+    width: 100%;
+    padding: 14px 0;
+    font-family: var(--font-heading);
+    font-size: var(--text-large);
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: left;
+  }
+  .site-header .site-nav .site-nav__close {
+    margin: -10px;
+    padding: 10px;
+  }
+}
+
+.site-footer .site-footer__inner .site-footer__rule--lower {
+  margin-top: var(--space-x-large);
+}
+
+@media (width <= 580px) {
+  .site-footer .site-footer__grid .site-footer__brand {
+    text-align: left;
+  }
+  .site-footer .site-footer__brand .site-footer__social,
+  .site-footer .site-footer__inner .site-footer__legal {
+    justify-content: flex-start;
+  }
+  .site-footer .site-footer__grid .site-footer__links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-x-large) var(--space-medium);
+    text-align: left;
+  }
+}
+
+.carousel .carousel__controls .carousel__btn[aria-disabled="true"] {
+  background: var(--color-bg-4);
+  cursor: default;
+  transform: none;
+}
+.carousel .carousel__controls .carousel__btn[aria-disabled="true"]:after {
+  opacity: .45;
+}

@@ -12,7 +12,7 @@ export function VideoCategoryPage() {
         <section className="band band--hero youtube-band youtube-band--category" data-astro-cid-dxasc3gn="">
           <div className="youtube-band__cols" data-astro-cid-dxasc3gn="">
             <div className="youtube-band__art" aria-hidden="true" data-astro-cid-dxasc3gn="">
-              <img width="764" height="1024" loading="eager" fetchPriority="high" data-astro-cid-dxasc3gn="" alt="" src={placeholder(764, 1024, "Tu zdjęcie")} />
+              <img width="764" height="1024" loading="eager" fetchPriority="high" data-astro-cid-dxasc3gn="" alt="" src={placeholder(764, 1024, "Tu zdjęcie", "video-1")} />
             </div>
             <div className="youtube-band__text" style={{ "--fit-em": "3.77" } as CSSProperties} data-astro-cid-dxasc3gn="">
               <h1 data-astro-cid-uqkncfhx="">
@@ -20,10 +20,10 @@ export function VideoCategoryPage() {
               </h1>
               <div className="lead category-desc" data-astro-cid-uqkncfhx="">
                 <p data-astro-cid-uqkncfhx="">
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Krótki film, w którym krok po kroku rozwiązujemy typowe zadanie. Zatrzymuj nagranie i próbuj sam, zanim zobaczysz rozwiązanie. Kartka i długopis obowiązkowe, kalkulator nie będzie potrzebny.
                 </p>
                 <p data-astro-cid-uqkncfhx="">
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Zaczynamy od najprostszego przykładu, a kończymy na zadaniu jak z egzaminu. Jeśli coś będzie za szybko, cofnij nagranie. Od tego są filmy. Pod filmem znajdziesz kartę pracy do pobrania. Wujo tłumaczy na kilka sposobów, więc któryś na pewno zadziała.
                 </p>
               </div>
               <p className="youtube-band__cta" data-astro-cid-dxasc3gn="">
@@ -38,15 +38,11 @@ export function VideoCategoryPage() {
         <section className="recent" id="recent" aria-labelledby="recent-title" data-astro-cid-uqkncfhx="">
           <h2 className="recent__title" id="recent-title" data-astro-cid-uqkncfhx="">
             <span data-astro-cid-uqkncfhx="">
-              Tytuł
+              Filmy:
             </span>
             {" "}
             <span data-astro-cid-uqkncfhx="">
               Nauka bez spiny
-            </span>
-            {" "}
-            <span data-astro-cid-uqkncfhx="">
-              Filmy
             </span>
           </h2>
           <div className="recent__cats" data-astro-cid-uqkncfhx="">
@@ -98,12 +94,12 @@ export function VideoCategoryPage() {
             <li data-astro-cid-uqkncfhx="">
               <article className="episode-card" data-astro-cid-ykgrifxj="">
                 <div className="episode-card__media" data-astro-cid-ykgrifxj="">
-                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie")} />
+                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie", "video-2")} />
                 </div>
                 <div className="episode-card__body" data-astro-cid-ykgrifxj="">
                   <h3 className="episode-card__title" data-astro-cid-ykgrifxj="">
                     <Link href="/videos/example/" data-astro-cid-ykgrifxj="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                      Jak dodawać ułamki o różnych mianownikach
                     </Link>
                   </h3>
                   <span className="episode-card__more link-arrow" aria-hidden="true" data-astro-cid-ykgrifxj="">
@@ -115,12 +111,12 @@ export function VideoCategoryPage() {
             <li data-astro-cid-uqkncfhx="">
               <article className="episode-card" data-astro-cid-ykgrifxj="">
                 <div className="episode-card__media" data-astro-cid-ykgrifxj="">
-                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie")} />
+                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie", "video-3")} />
                 </div>
                 <div className="episode-card__body" data-astro-cid-ykgrifxj="">
                   <h3 className="episode-card__title" data-astro-cid-ykgrifxj="">
                     <Link href="/videos/example/" data-astro-cid-ykgrifxj="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                      Pole trójkąta: skąd się bierze wzór
                     </Link>
                   </h3>
                   <span className="episode-card__more link-arrow" aria-hidden="true" data-astro-cid-ykgrifxj="">
@@ -132,12 +128,12 @@ export function VideoCategoryPage() {
             <li data-astro-cid-uqkncfhx="">
               <article className="episode-card" data-astro-cid-ykgrifxj="">
                 <div className="episode-card__media" data-astro-cid-ykgrifxj="">
-                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie")} />
+                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie", "video-4")} />
                 </div>
                 <div className="episode-card__body" data-astro-cid-ykgrifxj="">
                   <h3 className="episode-card__title" data-astro-cid-ykgrifxj="">
                     <Link href="/videos/example/" data-astro-cid-ykgrifxj="">
-                      Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                      Procenty: trzy typy zadań
                     </Link>
                   </h3>
                   <span className="episode-card__more link-arrow" aria-hidden="true" data-astro-cid-ykgrifxj="">
@@ -149,12 +145,12 @@ export function VideoCategoryPage() {
             <li data-astro-cid-uqkncfhx="">
               <article className="episode-card" data-astro-cid-ykgrifxj="">
                 <div className="episode-card__media" data-astro-cid-ykgrifxj="">
-                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie")} />
+                  <img width="640" height="360" className="astro-ykgrifxj" loading="lazy" decoding="async" data-astro-cid-ykgrifxj="" alt="" src={placeholder(640, 360, "Tu zdjęcie", "video-5")} />
                 </div>
                 <div className="episode-card__body" data-astro-cid-ykgrifxj="">
                   <h3 className="episode-card__title" data-astro-cid-ykgrifxj="">
                     <Link href="/videos/example/" data-astro-cid-ykgrifxj="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                      Twierdzenie Pitagorasa na przykładach
                     </Link>
                   </h3>
                   <span className="episode-card__more link-arrow" aria-hidden="true" data-astro-cid-ykgrifxj="">

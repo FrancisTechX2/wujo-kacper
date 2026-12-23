@@ -60,7 +60,6 @@ export function SiteHeader() {
                               <ul className="mega__list" data-astro-cid-nen7h5rs="">
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/free-resources/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Artykuły
                                     </span>
@@ -68,15 +67,13 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/book-notes/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
-                                      Notatki z książek
+                                      Notatki z&nbsp;książek
                                     </span>
                                   </Link>
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/videos/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Filmy
                                     </span>
@@ -84,7 +81,6 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/podcast/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Podcast
                                     </span>
@@ -92,7 +88,6 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/newsletter/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Newsletter
                                     </span>
@@ -107,7 +102,6 @@ export function SiteHeader() {
                               <ul className="mega__list" data-astro-cid-nen7h5rs="">
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/topic-1/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Wujo tłumaczy
                                     </span>
@@ -115,7 +109,6 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/topic-2/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Pogadajmy z Wujem
                                     </span>
@@ -123,7 +116,6 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/topic-3/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Misja: Egzamin
                                     </span>
@@ -131,7 +123,6 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/topic-4/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Nauka bez spiny
                                     </span>
@@ -139,7 +130,6 @@ export function SiteHeader() {
                                 </li>
                                 <li data-astro-cid-nen7h5rs="">
                                   <Link href="/topic-5/" data-astro-cid-nen7h5rs="">
-                                    <img width="32" height="30" loading="lazy" data-astro-cid-nen7h5rs="" alt="" src={placeholder(32, 30, "")} />
                                     <span data-astro-cid-nen7h5rs="">
                                       Wujo poleca
                                     </span>

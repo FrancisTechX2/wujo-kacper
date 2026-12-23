@@ -20,58 +20,58 @@ export function Topic3Page() {
               </p>
             </div>
             <div className="archive-hero__art archive-hero__art--inline" data-astro-cid-a4a2g2td="">
-              <img width="956" height="740" style={{ maxWidth: "956px" }} loading="eager" fetchPriority="high" data-astro-cid-a4a2g2td="" alt="" src={placeholder(956, 740, "Tu zdjęcie")} />
+              <img width="956" height="740" style={{ maxWidth: "956px" }} loading="eager" fetchPriority="high" data-astro-cid-a4a2g2td="" alt="" src={placeholder(956, 740, "Tu zdjęcie", "exam-1")} />
             </div>
           </div>
         </section>
         <div className="hub-intro" data-astro-cid-h6iwibqe="">
           <div className="hub-intro__main prose" data-astro-cid-h6iwibqe="">
             <h2>
-              Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+              Egzamin ósmoklasisty: co warto wiedzieć na start
             </h2>
             {" "}
             <p>
-              Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+              Egzamin ósmoklasisty sprawdza trzy przedmioty: język polski, matematykę i język obcy. Najwięcej punktów ucieka nie przez brak wiedzy, ale przez nieuważne czytanie poleceń.
             </p>
             {" "}
             <p>
-              Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+              Zanim zaczniesz liczyć, podkreśl, o co dokładnie pytają. W zadaniach otwartych liczy się tok rozumowania, więc zapisuj obliczenia, a nie tylko wynik. Arkusze z poprzednich lat to najlepszy trening, bo pokazują, jak naprawdę wyglądają zadania.
             </p>
             {" "}
             <p>
-              Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+              Rozwiązuj je z zegarkiem w ręku, żeby oswoić się z czasem. Zrób plan: jeden dział na tydzień i jeden pełny arkusz na koniec miesiąca.
             </p>
             {" "}
             <p>
-              Krótki podpis
+              Telefon w drugim pokoju
             </p>
             {" "}
             <h2>
-              Tu wpisz nagłówek sekcji
+              Misja: Egzamin
             </h2>
             {" "}
             <p>
-              Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+              Zadania, w których się pomyliłeś, zapisuj w osobnym zeszycie błędów. Przed samym egzaminem nie zaczynaj nowych tematów, tylko utrwalaj to, co już umiesz. Wyśpij się, zjedz śniadanie i weź dwa długopisy, bo jeden lubi się kończyć w najgorszym momencie.
             </p>
             {" "}
             <p>
-              Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+              Stres przed egzaminem jest normalny. Oznacza tylko tyle, że ci zależy. Jeśli utkniesz na zadaniu, przejdź dalej i wróć do niego na końcu.
             </p>
             {" "}
             <p>
-              Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+              Wypracowanie zacznij od planu: teza, dwa argumenty, przykłady i zakończenie. Plan zajmuje pięć minut, a oszczędza dwadzieścia minut skreślania.
             </p>
             {" "}
             <h3>
-              Tu wpisz nagłówek sekcji
+              Co jest na egzaminie
             </h3>
             {" "}
             <p>
-              Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+              Na lekturach warto znać nie tylko fabułę, ale też bohaterów i problemy, o których mówią. W języku obcym najczęściej pomaga codzienne osłuchanie: piosenka, krótki film, kilka nowych słówek. Zostaw sobie na końcu kilka minut na sprawdzenie odpowiedzi.
             </p>
             {" "}
             <p>
-              Podpis
+              Dwadzieścia pięć minut nauki, pięć minut przerwy
             </p>
           </div>
           <div className="hub-intro__side" data-astro-cid-h6iwibqe="">
@@ -86,7 +86,7 @@ export function Topic3Page() {
                   </span>
                 </p>
                 <p className="subscribe-card__blurb" data-astro-cid-ang57ost="">
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Krótkie wyjaśnienia, triki, ciekawostki i mini-lekcje, prosto na maila. Nauka bez spiny.
                 </p>
                 <form className="subscribe-form subscribe-form--stacked subscribe-form--light" method="post" data-subscribe="" data-astro-cid-7u2mu3qg="">
                   <input type="text" name="website" tabIndex={-1} autoComplete="off" className="subscribe-form__hp" aria-hidden="true" data-astro-cid-7u2mu3qg="" />
@@ -102,7 +102,7 @@ export function Topic3Page() {
                   <p className="subscribe-form__status" role="status" aria-live="polite" data-astro-cid-7u2mu3qg="" />
                 </form>
                 <p className="subscribe-card__note" data-astro-cid-ang57ost="">
-                  {"Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. "}
+                  {"Możesz się wypisać w każdej chwili. Zapisując się, akceptujesz "}
                   <Link href="/privacy-policy/" data-astro-cid-ang57ost="">
                     politykę prywatności
                   </Link>
@@ -116,19 +116,19 @@ export function Topic3Page() {
           <div className="hub-book__cols" data-astro-cid-h6iwibqe="">
             <div className="hub-book__text" data-astro-cid-h6iwibqe="">
               <h2 className="hub-book__title" id="hub-book-title" data-astro-cid-h6iwibqe="">
-                Tu wpisz nagłówek sekcji
+                Polecana lektura
               </h2>
               <p className="hub-book__lead" data-astro-cid-h6iwibqe="">
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Zanim zaczniesz liczyć, podkreśl, o co dokładnie pytają. W zadaniach otwartych liczy się tok rozumowania, więc zapisuj obliczenia, a nie tylko wynik.
               </p>
               <p data-astro-cid-h6iwibqe="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Arkusze z poprzednich lat to najlepszy trening, bo pokazują, jak naprawdę wyglądają zadania.
               </p>
               <p data-astro-cid-h6iwibqe="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Rozwiązuj je z zegarkiem w ręku, żeby oswoić się z czasem. Zrób plan: jeden dział na tydzień i jeden pełny arkusz na koniec miesiąca.
               </p>
               <p data-astro-cid-h6iwibqe="">
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Zadania, w których się pomyliłeś, zapisuj w osobnym zeszycie błędów. Przed samym egzaminem nie zaczynaj nowych tematów, tylko utrwalaj to, co już umiesz. Wyśpij się, zjedz śniadanie i weź dwa długopisy, bo jeden lubi się kończyć w najgorszym momencie.
               </p>
               <p data-astro-cid-h6iwibqe="">
                 <a className="btn btn--primary" href="#" target="_blank" rel="noopener nofollow" data-astro-cid-h6iwibqe="">
@@ -137,7 +137,7 @@ export function Topic3Page() {
               </p>
             </div>
             <div className="hub-book__art" data-astro-cid-h6iwibqe="">
-              <img width="722" height="1024" loading="lazy" decoding="async" data-astro-cid-h6iwibqe="" alt="" src={placeholder(722, 1024, "Tu zdjęcie")} />
+              <img width="722" height="1024" loading="lazy" decoding="async" data-astro-cid-h6iwibqe="" alt="" src={placeholder(722, 1024, "Tu zdjęcie", "exam-2")} />
             </div>
           </div>
         </section>
@@ -145,7 +145,7 @@ export function Topic3Page() {
           <div className="container carousel__head carousel__head--plain carousel__head--wrap-phone" data-astro-cid-oulirr76="">
             <div className="carousel__heading" data-astro-cid-oulirr76="">
               <h2 className="carousel__title carousel__title--plain" id="hub-videos-title" data-astro-cid-oulirr76="">
-                Nagłówek sekcji
+                Najnowsze wpisy
               </h2>
               <p className="carousel__link" data-astro-cid-oulirr76="">
                 <Link href="/videos/" data-astro-cid-oulirr76="">
@@ -163,17 +163,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-3")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2025-02-14T09:49:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        14 lutego 2025
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Jak pracować z arkuszami z poprzednich lat
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -185,17 +185,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-4")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2025-02-07T09:46:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        7 lutego 2025
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Zeszyt błędów, czyli najcenniejszy zeszyt przed egzaminem
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -207,17 +207,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-5")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2025-01-21T10:26:04.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        21 stycznia 2025
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                        Plan nauki na ostatni miesiąc przed egzaminem
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -229,17 +229,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-6")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2024-12-20T14:52:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        20 grudnia 2024
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                        Wypracowanie na egzaminie: teza, argumenty, zakończenie
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -251,17 +251,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-7")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2024-12-17T14:42:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        17 grudnia 2024
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Zadania otwarte z matematyki: jak zapisywać rozwiązanie
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -273,17 +273,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-8")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2024-12-12T14:56:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        12 grudnia 2024
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Lektury obowiązkowe: jak je powtórzyć z głową
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -295,17 +295,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-9")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2024-06-25T11:30:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        25 czerwca 2024
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Dzień egzaminu: co spakować i jak się nie stresować
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -317,17 +317,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-10")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2024-04-16T15:02:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        16 kwietnia 2024
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                        Ile czasu na które zadanie? Jak rozplanować arkusz
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -339,17 +339,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-11")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2024-04-12T11:24:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        12 kwietnia 2024
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Język obcy codziennie: dziesięć minut, które robią różnicę
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -361,17 +361,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-12")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2023-09-29T11:40:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        29 września 2023
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Egzamin ósmoklasisty: co warto wiedzieć na start
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -383,17 +383,17 @@ export function Topic3Page() {
               <li data-astro-cid-h6iwibqe="">
                 <article className="media-card" data-astro-cid-hev3rk2g="">
                   <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                    <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "exam-13")} />
                   </Link>
                   <div className="media-card__body" data-astro-cid-hev3rk2g="">
                     <p className="media-card__date" data-astro-cid-hev3rk2g="">
                       <time dateTime="2023-04-24T11:45:00.000Z" data-astro-cid-hev3rk2g="">
-                        1 stycznia 2025
+                        24 kwietnia 2023
                       </time>
                     </p>
                     <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                       <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                        Dłuższy nagłówek, który opisuje tę sekcję
+                        Jak pracować z arkuszami z poprzednich lat
                       </Link>
                     </h3>
                     <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -407,25 +407,25 @@ export function Topic3Page() {
         </section>
         <section className="hub-posts" aria-labelledby="hub-posts-title" data-astro-cid-h6iwibqe="">
           <h2 className="hub-posts__title" id="hub-posts-title" data-astro-cid-h6iwibqe="">
-            Nagłówek tej sekcji
+            Plan na ostatni miesiąc
           </h2>
           <div className="hub-posts__grid" data-astro-cid-h6iwibqe="">
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-14")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Zeszyt błędów, czyli najcenniejszy zeszyt przed egzaminem
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2022-09-14T16:31:51.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    14 września 2022
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Stres przed egzaminem jest normalny. Oznacza tylko tyle, że ci zależy. Jeśli utkniesz na zadaniu, przejdź dalej i wróć do niego na końcu.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -435,20 +435,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-15")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Tytuł wpisu albo materiału
+                  Plan nauki na ostatni miesiąc przed egzaminem
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-10-15T16:30:19.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    15 października 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                    Wypracowanie zacznij od planu: teza, dwa argumenty, przykłady i zakończenie. Plan zajmuje pięć minut, a oszczędza dwadzieścia minut skreślania.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -458,20 +458,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-16")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Tu wpisz nagłówek sekcji
+                  Misja: Egzamin
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-09-17T16:28:37.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    17 września 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Na lekturach warto znać nie tylko fabułę, ale też bohaterów i problemy, o których mówią. W języku obcym najczęściej pomaga codzienne osłuchanie: piosenka, krótki film, kilka nowych słówek.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -481,20 +481,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-17")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Nagłówek tej sekcji
+                  Co jest na egzaminie
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-09-03T16:27:16.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    3 września 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Zostaw sobie na końcu kilka minut na sprawdzenie odpowiedzi. Przygotowanie zaczyna się dużo wcześniej niż w maju, ale nigdy nie jest za późno, żeby zacząć.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -504,20 +504,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-18")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Tytuł wpisu albo materiału
+                  Wypracowanie na egzaminie: teza, argumenty, zakończenie
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-04-16T16:26:12.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    16 kwietnia 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                    Nie chodzi o to, żeby się bać egzaminu, tylko żeby wiedzieć, czego się po nim spodziewać. Egzamin ósmoklasisty sprawdza trzy przedmioty: język polski, matematykę i język obcy.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -527,20 +527,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-19")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów
+                  Czytaj polecenia, nie trać punktów
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-04-07T15:58:31.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    7 kwietnia 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                    Zanim zaczniesz liczyć, podkreśl, o co dokładnie pytają. W zadaniach otwartych liczy się tok rozumowania, więc zapisuj obliczenia, a nie tylko wynik.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -550,20 +550,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-20")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Zadania otwarte z matematyki: jak zapisywać rozwiązanie
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-02-26T15:56:01.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    26 lutego 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                    Arkusze z poprzednich lat to najlepszy trening, bo pokazują, jak naprawdę wyglądają zadania. Rozwiązuj je z zegarkiem w ręku, żeby oswoić się z czasem.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -573,20 +573,20 @@ export function Topic3Page() {
             </article>
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "exam-21")} />
               </Link>
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Lektury obowiązkowe: jak je powtórzyć z głową
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2021-02-22T12:06:04.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    22 lutego 2021
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Zrób plan: jeden dział na tydzień i jeden pełny arkusz na koniec miesiąca. Zadania, w których się pomyliłeś, zapisuj w osobnym zeszycie błędów.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -597,16 +597,16 @@ export function Topic3Page() {
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Dzień egzaminu: co spakować i jak się nie stresować
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2020-03-30T15:54:50.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    30 marca 2020
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                    Przed samym egzaminem nie zaczynaj nowych tematów, tylko utrwalaj to, co już umiesz. Wyśpij się, zjedz śniadanie i weź dwa długopisy, bo jeden lubi się kończyć w najgorszym momencie.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -617,16 +617,16 @@ export function Topic3Page() {
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                  Ile czasu na które zadanie? Jak rozplanować arkusz
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2020-03-20T15:53:51.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    20 marca 2020
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Stres przed egzaminem jest normalny. Oznacza tylko tyle, że ci zależy. Jeśli utkniesz na zadaniu, przejdź dalej i wróć do niego na końcu. Wypracowanie zacznij od planu: teza, dwa argumenty, przykłady i zakończenie.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -637,16 +637,16 @@ export function Topic3Page() {
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                  Język obcy codziennie: dziesięć minut, które robią różnicę
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2020-02-20T15:52:36.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    20 lutego 2020
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                    Plan zajmuje pięć minut, a oszczędza dwadzieścia minut skreślania. Na lekturach warto znać nie tylko fabułę, ale też bohaterów i problemy, o których mówią.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej
@@ -657,16 +657,16 @@ export function Topic3Page() {
             <article className="post-card post-card--grid" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
               <div className="post-card__body" data-astro-cid-jyep6blv="">
                 <h3 className="post-card__title" data-astro-cid-jyep6blv="">
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach
+                  Codzienne osłuchanie z językiem
                 </h3>
                 <p className="post-card__date" data-astro-cid-jyep6blv="">
                   <time dateTime="2020-02-18T15:51:03.000Z" data-astro-cid-jyep6blv="">
-                    1 stycznia 2025
+                    18 lutego 2020
                   </time>
                 </p>
                 <div className="post-card__text" data-astro-cid-jyep6blv="">
                   <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                    Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                    Zostaw sobie na końcu kilka minut na sprawdzenie odpowiedzi. Przygotowanie zaczyna się dużo wcześniej niż w maju, ale nigdy nie jest za późno, żeby zacząć.
                   </p>
                   <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                     Czytaj dalej

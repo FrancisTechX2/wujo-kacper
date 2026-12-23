@@ -20,7 +20,7 @@ export function VideoPage() {
                 </Link>
               </p>
               <h1 className="page-hero__title" data-astro-cid-75ysl5lo="">
-                Nagłówek sekcji
+                Polecane filmy
               </h1>
               <div className="page-hero__meta" data-astro-cid-75ysl5lo="">
                 <img className="page-hero__avatar" width="60" height="60" loading="lazy" data-astro-cid-75ysl5lo="" alt="" src={placeholder(60, 60, "")} />
@@ -31,7 +31,7 @@ export function VideoPage() {
                   /
                 </span>
                 <time dateTime="2025-04-18T09:54:00.000Z" data-astro-cid-75ysl5lo="">
-                  1 stycznia 2025
+                  18 kwietnia 2025
                 </time>
                 <span aria-hidden="true" data-astro-cid-75ysl5lo="">
                   /
@@ -65,11 +65,11 @@ export function VideoPage() {
           <div className="single-cols__main" data-astro-cid-lo7nss5t="">
             <div className="video-main" data-astro-cid-jqrhnq2t="">
               <div className="video-player" data-astro-cid-jqrhnq2t="">
-                <iframe loading="lazy" data-astro-cid-jqrhnq2t="" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ece5e1;color:#54505b;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
+                <iframe loading="lazy" data-astro-cid-jqrhnq2t="" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ddd0bf;color:#47414d;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
               </div>
               <div className="prose">
                 <p>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  Krótki film, w którym krok po kroku rozwiązujemy typowe zadanie. Zatrzymuj nagranie i próbuj sam, zanim zobaczysz rozwiązanie. Kartka i długopis obowiązkowe, kalkulator nie będzie potrzebny.
                 </p>
               </div>
             </div>
@@ -82,7 +82,7 @@ export function VideoPage() {
                     Wujo Kacper
                   </h2>
                   <p data-astro-cid-jqrhnq2t="">
-                    Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Zaczynamy od najprostszego przykładu, a kończymy na zadaniu jak z egzaminu. Jeśli coś będzie za szybko, cofnij nagranie. Od tego są filmy. Pod filmem znajdziesz kartę pracy do pobrania.
                   </p>
                 </div>
                 <a className="yt-box__button" href="#" target="_blank" rel="noopener" data-astro-cid-jqrhnq2t="">
@@ -97,7 +97,7 @@ export function VideoPage() {
           <section className="band band--hero youtube-band youtube-band--promo" data-astro-cid-dxasc3gn="">
             <div className="youtube-band__cols" data-astro-cid-dxasc3gn="">
               <div className="youtube-band__art" aria-hidden="true" data-astro-cid-dxasc3gn="">
-                <img width="764" height="1024" loading="lazy" data-astro-cid-dxasc3gn="" alt="" src={placeholder(764, 1024, "Tu zdjęcie")} />
+                <img width="764" height="1024" loading="lazy" data-astro-cid-dxasc3gn="" alt="" src={placeholder(764, 1024, "Tu zdjęcie", "video-1")} />
               </div>
               <div className="youtube-band__text" data-astro-cid-dxasc3gn="">
                 <h2 data-astro-cid-jqrhnq2t="">
@@ -107,10 +107,10 @@ export function VideoPage() {
                   </span>
                 </h2>
                 <p className="lead" data-astro-cid-jqrhnq2t="">
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Wujo tłumaczy na kilka sposobów, więc któryś na pewno zadziała. Nowe filmy pojawiają się regularnie, a każdy trwa kilka minut.
                 </p>
                 <p data-astro-cid-jqrhnq2t="">
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Wybierz temat, który sprawia ci kłopot, i obejrzyj go dwa razy: dziś i za tydzień. Filmy są podzielone na działy, żeby łatwo było znaleźć to, czego szukasz.
                 </p>
                 <p className="youtube-band__cta" data-astro-cid-dxasc3gn="">
                   <a className="youtube-band__btn" href="#" target="_blank" rel="noopener" data-astro-cid-dxasc3gn="">
@@ -140,17 +140,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-2")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2025-02-14T09:49:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          14 lutego 2025
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Dłuższy nagłówek, który opisuje tę sekcję
+                          Ułamki zwykłe w siedem minut
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -162,17 +162,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-3")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2025-02-07T09:46:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          7 lutego 2025
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Dłuższy nagłówek, który opisuje tę sekcję
+                          Jak dodawać ułamki o różnych mianownikach
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -184,17 +184,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-4")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2025-01-24T09:41:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          24 stycznia 2025
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Dłuższy nagłówek, który opisuje tę sekcję
+                          Pole trójkąta: skąd się bierze wzór
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -206,17 +206,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-5")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2025-01-21T10:26:04.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          21 stycznia 2025
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Procenty: trzy typy zadań
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -228,17 +228,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-6")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2025-01-17T15:00:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          17 stycznia 2025
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Twierdzenie Pitagorasa na przykładach
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -250,17 +250,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-7")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2025-01-10T14:58:19.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          10 stycznia 2025
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach
+                          Typowe zadanie krok po kroku
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -272,17 +272,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-8")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-12-27T10:44:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          27 grudnia 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Równania z jedną niewiadomą
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -294,17 +294,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-9")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-12-20T14:52:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          20 grudnia 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Kolejność wykonywania działań
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -316,17 +316,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-10")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-12-17T14:42:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          17 grudnia 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Dłuższy nagłówek, który opisuje tę sekcję
+                          Części mowy w dziesięć minut
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">
@@ -338,17 +338,17 @@ export function VideoPage() {
                 <li data-astro-cid-jqrhnq2t="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/videos/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "video-11")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-12-12T14:56:00.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          12 grudnia 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/videos/example/" data-astro-cid-hev3rk2g="">
-                          Dłuższy nagłówek, który opisuje tę sekcję
+                          Jak napisać rozprawkę krok po kroku
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/videos/example/" data-astro-cid-hev3rk2g="">

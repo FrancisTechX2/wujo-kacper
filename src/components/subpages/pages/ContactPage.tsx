@@ -17,12 +17,12 @@ export function ContactPage() {
             <p>
               Napisz, jeśli masz pytanie o lekcje, kursy albo materiały.
             </p>
-            <h2 id="">
-              Nagłówek
+            <h2>
+              Gdzie jeszcze mnie znajdziesz
             </h2>
             <ul>
               <li>
-                {"Możesz tu podać liczby, wyniki albo opinie kursantów. "}
+                {"Filmy z wyjaśnieniami: "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   YouTube
                 </a>
@@ -36,21 +36,21 @@ export function ContactPage() {
                 </a>
               </li>
               <li>
-                {"Etykieta "}
+                {"Kursy i przygotowanie do egzaminów: "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Akademia
                 </a>
               </li>
               <li>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Odpisuję zwykle w ciągu kilku dni roboczych. Jeśli piszesz w sprawie lekcji, podaj klasę i przedmiot.
               </li>
             </ul>
           </div>
           <section className="contact-card" aria-labelledby="contact-title" data-astro-cid-vekgkm42="">
             <div className="contact-card__head" data-astro-cid-vekgkm42="">
-              <img width="160" height="180" loading="eager" data-astro-cid-vekgkm42="" alt="" src={placeholder(160, 180, "Tu zdjęcie")} />
+              <img width="160" height="180" loading="eager" data-astro-cid-vekgkm42="" alt="" src={placeholder(160, 180, "Tu zdjęcie", "desk-1")} />
               <h2 className="contact-card__title" id="contact-title" data-astro-cid-vekgkm42="">
-                Nagłówek
+                Napisz do mnie
               </h2>
             </div>
             <form className="contact-form" method="post" data-contact="" data-astro-cid-vekgkm42="">
@@ -95,39 +95,39 @@ export function ContactPage() {
         </section>
         <section className="contact-faq" data-astro-cid-6bfsojfh="">
           <h2 className="contact-faq__title" data-astro-cid-6bfsojfh="">
-            Tytuł wpisu albo materiału
+            Najczęstsze pytania
           </h2>
           <div className="prose contact-faq__list">
             <details className="accordion" data-astro-cid-23f2qtlq="">
               <summary className="accordion__summary" data-astro-cid-23f2qtlq="">
-                Tu wpisz krótki tekst
+                Jak wyglądają pierwsze zajęcia?
               </summary>
               <div className="accordion__body" data-astro-cid-23f2qtlq="">
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Na pierwszych zajęciach poznajemy się i sprawdzamy, co już idzie dobrze, a co sprawia kłopot. Nie ma żadnego testu ani oceniania. Na koniec ustalamy prosty plan na kolejne tygodnie.
                 </p>
               </div>
             </details>
             <details className="accordion" data-astro-cid-23f2qtlq="">
               <summary className="accordion__summary" data-astro-cid-23f2qtlq="">
-                Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                Czy lekcje odbywają się online, czy na miejscu?
               </summary>
               <div className="accordion__body" data-astro-cid-23f2qtlq="">
                 <p>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Lekcje mogą odbywać się online albo stacjonarnie. Szczegóły ustalamy indywidualnie, w zależności od potrzeb ucznia i terminów.
                 </p>
               </div>
             </details>
             <details className="accordion" data-astro-cid-23f2qtlq="">
               <summary className="accordion__summary" data-astro-cid-23f2qtlq="">
-                Tu wpisz krótki tekst
+                Czy rodzic może być obecny na zajęciach?
               </summary>
               <div className="accordion__body" data-astro-cid-23f2qtlq="">
                 <p>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Oczywiście, zwłaszcza na początku. Wielu uczniom łatwiej się otworzyć, kiedy rodzic jest obok.
                 </p>
                 <p>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Po zajęciach rodzic może też dostać krótkie podsumowanie: co przerobiliśmy i nad czym warto popracować.
                 </p>
               </div>
             </details>

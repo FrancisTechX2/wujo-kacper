@@ -21,7 +21,7 @@ export function ArticlePage() {
                 </Link>
               </p>
               <h1 className="page-hero__title" data-astro-cid-75ysl5lo="">
-                Tytuł wpisu albo materiału
+                Jak zapamiętać tabliczkę mnożenia bez wkuwania na pamięć
               </h1>
               <div className="page-hero__meta" data-astro-cid-75ysl5lo="">
                 <img className="page-hero__avatar" width="60" height="60" loading="lazy" data-astro-cid-75ysl5lo="" alt="" src={placeholder(60, 60, "")} />
@@ -32,7 +32,7 @@ export function ArticlePage() {
                   /
                 </span>
                 <time dateTime="2025-02-05T11:14:30.000Z" data-astro-cid-75ysl5lo="">
-                  1 stycznia 2025
+                  5 lutego 2025
                 </time>
                 <span aria-hidden="true" data-astro-cid-75ysl5lo="">
                   /
@@ -65,57 +65,57 @@ export function ArticlePage() {
         <div className="single-cols single-cols--overlap single-cols--reverse" data-astro-cid-lo7nss5t="">
           <div className="single-cols__main" data-astro-cid-lo7nss5t="">
             <figure className="featured-image" data-astro-cid-sz7cpwzg="">
-              <img width="1400" height="735" className="astro-sz7cpwzg" loading="eager" fetchPriority="high" decoding="async" data-astro-cid-sz7cpwzg="" alt="" src={placeholder(1400, 735, "Tu zdjęcie")} />
+              <img width="1400" height="735" className="astro-sz7cpwzg" loading="eager" fetchPriority="high" decoding="async" data-astro-cid-sz7cpwzg="" alt="" src={placeholder(1400, 735, "Tu zdjęcie", "learn-1")} />
             </figure>
             <div className="article__toc-mobile" data-astro-cid-km42ov5h="">
-              <nav className="toc" data-astro-cid-p33bl5ka="" aria-label="Link">
+              <nav className="toc" data-astro-cid-p33bl5ka="" aria-label="Spis treści">
                 <p className="toc__title" data-astro-cid-p33bl5ka="">
                   W tym artykule:
                 </p>
                 <ol className="toc__list" data-astro-cid-p33bl5ka="">
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#why-fun-helps-beat-boredom-at-work-the-science-of-play-and-productivity" data-astro-cid-p33bl5ka="">
-                      Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                    <a href="#porownuj-sie-z-soba-sprzed-miesiaca" data-astro-cid-p33bl5ka="">
+                      Porównuj się z sobą sprzed miesiąca
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#how-to-make-your-work-actually-fun" data-astro-cid-p33bl5ka="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                    <a href="#telefon-a-nauka-jak-sie-nie-rozpraszac-kiedy-wszystko-pika" data-astro-cid-p33bl5ka="">
+                      Telefon a nauka: jak się nie rozpraszać, kiedy wszystko pika
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#1-find-your-own-play-personality" data-astro-cid-p33bl5ka="">
-                      Tytuł wpisu albo materiału
+                    <a href="#geometria-na-kartce-w-kratke-najpierw-rysunek-potem-rachunki" data-astro-cid-p33bl5ka="">
+                      Geometria na kartce w kratkę: najpierw rysunek, potem rachunki
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#2-ask-yourself-what-would-this-look-like-if-it-were-fun" data-astro-cid-p33bl5ka="">
-                      Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                    <a href="#potegi-i-pierwiastki-bez-paniki" data-astro-cid-p33bl5ka="">
+                      Potęgi i pierwiastki bez paniki
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#3-craft-your-productivity-playlist" data-astro-cid-p33bl5ka="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                    <a href="#ortografia-w-praktyce-o-u-rz-z-i-kilka-sprytnych-skojarzen" data-astro-cid-p33bl5ka="">
+                      Ortografia w praktyce: ó, u, rz, ż i kilka sprytnych skojarzeń
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#4-seek-out-side-quests" data-astro-cid-p33bl5ka="">
-                      Tu wpisz nagłówek sekcji
+                    <a href="#sprawdz-sie" data-astro-cid-p33bl5ka="">
+                      Sprawdź się
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#5-set-yourself-a-challenge" data-astro-cid-p33bl5ka="">
-                      Tytuł wpisu albo materiału
+                    <a href="#jak-zapamietac-tabliczke-mnozenia-bez-wkuwania-na-pamiec" data-astro-cid-p33bl5ka="">
+                      Jak zapamiętać tabliczkę mnożenia bez wkuwania na pamięć
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#6-enjoy-the-process-not-the-outcome" data-astro-cid-p33bl5ka="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                    <a href="#ulamki-wcale-nie-gryza-pizza-czekolada-i-odrobina-logiki" data-astro-cid-p33bl5ka="">
+                      Ułamki wcale nie gryzą: pizza, czekolada i odrobina logiki
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#7-create-your-own-playlist" data-astro-cid-p33bl5ka="">
-                      Tytuł wpisu albo materiału
+                    <a href="#co-zrobic-kiedy-siadasz-do-lekcji-i-nic-nie-wchodzi-do-glowy" data-astro-cid-p33bl5ka="">
+                      Co zrobić, kiedy siadasz do lekcji i nic nie wchodzi do głowy
                     </a>
                   </li>
                 </ol>
@@ -123,657 +123,666 @@ export function ArticlePage() {
             </div>
             <div className="prose article__body">
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach.
               </p>
               <p>
-                {"Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                {"Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju. "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   <em>
                     Akademia
                   </em>
                 </a>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                {" "}
+                Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć.
               </p>
               <p>
-                {"Dodaj konkretny przykład albo krótką historię. "}
+                {"Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić. "}
                 <a href="#">
                   Link
                 </a>
-                {" Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl."}
+                {" Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki. Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz. A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać."}
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem. Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Zadawaj pytania, nawet te, które wydają ci się oczywiste. Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach. Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu.
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem? Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć.
               </p>
-              <h2 id="">
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach
+              <h2 id="porownuj-sie-z-soba-sprzed-miesiaca">
+                Porównuj się z sobą sprzed miesiąca
               </h2>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie. Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <blockquote>
-                Ten akapit to miejsce na
-                <br />
-                Twoje doświadczenia. Napisz, co
-                <br />
-                czytelnik może zrobić od
-                <br />
-                razu po lekturze.
+                Kiedy coś nie wychodzi, zmień
+                sposób, a nie tylko liczbę powtórzeń. Rysunek,
+                schemat albo tabelka często tłumaczą
+                więcej niż strona tekstu.
               </blockquote>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić. Nagradzaj się za skończony blok, nie za spędzony przy książce czas.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia.
               </p>
               <p>
-                {"Krótki podpis "}
+                {"Telefon w drugim pokoju "}
                 <a href="#" target="_blank" rel="noopener">
                   Zobacz więcej
                 </a>
-                Opisz, czego dotyczy ten fragment i komu się przyda.
+                {" "}
+                Razem znajdziemy odpowiedź szybciej, niż myślisz.
+                {" "}
                 <em>
-                  Podpis
+                  Dwadzieścia pięć minut nauki, pięć minut przerwy
                 </em>
-                {" Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów."}
+                {" Najważniejsze: zacznij dziś, nawet od pięciu minut. Większość uczniów nie ma problemu z głową, tylko z metodą nauki."}
               </p>
               <p>
-                {"Tekst "}
+                {"Jedno zadanie naraz "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Czytaj dalej
                 </a>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                {" "}
+                Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy. Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci.
+                {" "}
                 <em>
-                  Podpis
+                  Powtórka po jednym dniu
                 </em>
-                {" Tu krótki tekst"}
+                {" Powtórka po tygodniu "}
                 <em>
-                  Podpis
+                  Zeszyt błędów pod ręką
                 </em>
-                {" Tu wpisz krótki tekst"}
+                {" Szklanka wody na biurku"}
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach.
               </p>
               <p>
-                {"Krótki podpis "}
+                {"Na koniec jedno zdanie podsumowania "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Zobacz więcej
                 </a>
-                {" Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. "}
+                {" Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju. "}
                 <em>
-                  Tekst
+                  Notatki z zajęć
                 </em>
-                {"Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. "}
+                {" "}
+                {"Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. "}
                 <a href="#" target="_blank" rel="noopener nofollow">
-                  Nagłówek tej sekcji
+                  Najczęstsze błędy
                 </a>
                 :
               </p>
               <blockquote>
-                {"Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten "}
+                {"Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć. "}
                 <em>
-                  temat.
+                  Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić
                 </em>
                 .”
               </blockquote>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki.
               </p>
               <p>
-                {"Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                {"Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz. "}
                 <a href="#" target="_blank" rel="noopener">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Jak pomóc dziecku w lekcjach, kiedy samemu nie pamięta się szkoły
                 </a>
-                Dodaj konkretny przykład albo krótką historię.
+                {" "}
+                A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać.
               </p>
               <ol>
                 <li>
-                  Tu wpisz krótki tekst
+                  Wujo Kacper
                 </li>
                 <li>
-                  Tu wpisz krótki tekst
+                  Telefon w drugim pokoju
                 </li>
                 <li>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem.
                 </li>
               </ol>
-              <h3 id="">
-                Tytuł wpisu albo materiału
+              <h3>
+                Notatki, które chce się czytać: hasła, strzałki i kolory
               </h3>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka. Zadawaj pytania, nawet te, które wydają ci się oczywiste.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy. Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach. Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem? Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć.
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca. Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie.
               </p>
-              <h3 id="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+              <h3>
+                Równania krok po kroku: co robimy z jedną stroną, robimy z drugą
               </h3>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu. Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Nagradzaj się za skończony blok, nie za spędzony przy książce czas. Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia. Razem znajdziemy odpowiedź szybciej, niż myślisz.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Najważniejsze: zacznij dziś, nawet od pięciu minut. Większość uczniów nie ma problemu z głową, tylko z metodą nauki. Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach. Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju.
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć. Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić.
               </p>
               <figure style={{ "--w": "1000px" } as CSSProperties}>
-                <img width="1400" height="801" loading="lazy" decoding="async" alt="" src={placeholder(1400, 801, "Tu zdjęcie")} />
+                <img width="1400" height="801" loading="lazy" decoding="async" alt="" src={placeholder(1400, 801, "Tu zdjęcie", "learn-2")} />
               </figure>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki. Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać. Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu. Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka. Zadawaj pytania, nawet te, które wydają ci się oczywiste.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach.
               </p>
               <blockquote>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu. Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem?
               </blockquote>
-              <h3 id="">
-                Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+              <h3>
+                Ile się uczyć dziennie? Krótko, ale codziennie
               </h3>
               <p>
-                {"Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. "}
+                {"Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć. Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca. "}
                 <a href="#" target="_blank" rel="noopener">
-                  Dodaj konkretny przykład albo krótką historię.
+                  Wypracowanie bez pustej kartki: plan w pięć minut
                 </a>
                 .
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie. Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń. Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu. Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić. Nagradzaj się za skończony blok, nie za spędzony przy książce czas. Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia. Razem znajdziemy odpowiedź szybciej, niż myślisz.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Najważniejsze: zacznij dziś, nawet od pięciu minut. Większość uczniów nie ma problemu z głową, tylko z metodą nauki. Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach.
               </p>
-              <h2 id="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+              <h2 id="telefon-a-nauka-jak-sie-nie-rozpraszac-kiedy-wszystko-pika">
+                Telefon a nauka: jak się nie rozpraszać, kiedy wszystko pika
               </h2>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju. Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć.
               </p>
               <ol>
                 <li>
-                  Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić.
                 </li>
                 <li>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki. Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz.
                 </li>
                 <li>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać.
                 </li>
                 <li>
-                  Tu wpisz krótki tekst
+                  Dwadzieścia pięć minut nauki, pięć minut przerwy
                 </li>
                 <li>
-                  Tu wpisz krótki tekst
+                  Jedno zadanie naraz
                 </li>
                 <li>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem.
                 </li>
                 <li>
-                  Ten akapit to miejsce na
+                  Wystarczy wrócić do materiału po jednym dniu,
+                  {" "}
                   <em>
-                    Twoje
+                    po trzech
                   </em>
-                  doświadczenia.
+                  {" "}
+                  dniach i po tygodniu.
                 </li>
               </ol>
-              <h2 id="">
-                Tytuł wpisu albo materiału
+              <h2 id="geometria-na-kartce-w-kratke-najpierw-rysunek-potem-rachunki">
+                Geometria na kartce w kratkę: najpierw rysunek, potem rachunki
               </h2>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka. Zadawaj pytania, nawet te, które wydają ci się oczywiste.
               </p>
               <figure style={{ "--w": "1000px" } as CSSProperties}>
-                <img width="1400" height="809" loading="lazy" decoding="async" alt="" src={placeholder(1400, 809, "Tu zdjęcie")} />
+                <img width="1400" height="809" loading="lazy" decoding="async" alt="" src={placeholder(1400, 809, "Tu zdjęcie", "learn-3")} />
               </figure>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy. Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach.
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu. Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem?
               </p>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć. Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie. Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń. Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu. Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa.
               </p>
               <p>
-                {"Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. "}
+                {"Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić. "}
                 <a href="#" target="_blank" rel="noopener">
                   Zobacz więcej
                 </a>
-                {" Krótko podsumuj najważniejszą myśl."}
+                {" Nagradzaj się za skończony blok, nie za spędzony przy książce czas."}
               </p>
-              <h3 id="">
+              <h3>
                 <strong>
-                  Tu wpisz nagłówek sekcji
+                  Krok po kroku
                 </strong>
               </h3>
               <p>
                 <strong>
-                  Tu krótki tekst
+                  Powtórka po jednym dniu
                 </strong>
-                {" Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię."}
+                {" Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia. Razem znajdziemy odpowiedź szybciej, niż myślisz."}
               </p>
               <p>
                 <strong>
-                  Opisz, czego dotyczy
+                  Kartkówka jutro? Awaryjny plan na jeden wieczór
                 </strong>
-                {" ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię."}
+                {" Najważniejsze: zacznij dziś, nawet od pięciu minut. Większość uczniów nie ma problemu z głową, tylko z metodą nauki."}
               </p>
               <p>
                 <strong>
-                  Tu krótki tekst
+                  Powtórka po tygodniu
                 </strong>
-                {" Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów."}
+                {" Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy. Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci."}
               </p>
               <p>
                 <strong>
-                  Wyjaśnij to
+                  Motywacja nie spada z nieba. Nawyk tak
                 </strong>
-                {" prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia."}
+                {" To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach. Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju."}
               </p>
               <p>
                 <strong>
-                  Tu krótki tekst
+                  Zeszyt błędów pod ręką
                 </strong>
-                {" Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze."}
+                {" Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć."}
               </p>
               <p>
                 <strong>
-                  Ten akapit
+                  Czytanie ze zrozumieniem: trzy pytania, które warto sobie zadać
                 </strong>
-                {" to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl."}
+                {" Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić. Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki."}
               </p>
               <p>
                 <strong>
-                  Tu krótki tekst
+                  Szklanka wody na biurku
                 </strong>
-                {" Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat."}
+                {" Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz. A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać."}
               </p>
               <p>
                 <strong>
-                  Krótko podsumuj najważniejszą
+                  Sen, śniadanie i woda: nudne rzeczy, które pomagają w nauce
                 </strong>
-                {" myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda."}
+                {" Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem."}
               </p>
               <p>
-                {"Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                {"Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu. "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Sprawdź
                 </a>
-                {" Krótki tekst"}
+                {" Na koniec jedno zdanie podsumowania"}
               </p>
               <figure style={{ "--w": "1000px" } as CSSProperties}>
-                <img width="1400" height="830" loading="lazy" decoding="async" alt="" src={placeholder(1400, 830, "Tu zdjęcie")} />
+                <img width="1400" height="830" loading="lazy" decoding="async" alt="" src={placeholder(1400, 830, "Tu zdjęcie", "learn-4")} />
               </figure>
-              <h3 id="">
-                Tytuł wpisu albo materiału
+              <h3>
+                Jak rozmawiać z nauczycielem, kiedy coś jest niejasne
               </h3>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka. Zadawaj pytania, nawet te, które wydają ci się oczywiste. Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach. Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem? Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć.
               </p>
-              <h2 id="">
-                Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+              <h2 id="potegi-i-pierwiastki-bez-paniki">
+                Potęgi i pierwiastki bez paniki
               </h2>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca. Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie.
               </p>
               <p>
-                {"Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. "}
+                {"Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. "}
                 <a href="#" target="_blank" rel="noopener">
                   Dowiedz się więcej
                 </a>
                 {" 😅"}
               </p>
               <figure style={{ "--w": "907px" } as CSSProperties}>
-                <img width="1400" height="1398" loading="lazy" decoding="async" alt="" src={placeholder(1400, 1398, "Tu zdjęcie")} />
+                <img width="1400" height="1398" loading="lazy" decoding="async" alt="" src={placeholder(1400, 1398, "Tu zdjęcie", "learn-5")} />
               </figure>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <p>
-                {"Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. "}
+                {"Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń. Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu. Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa. "}
                 <a href="#" target="_blank" rel="noopener nofollow">
-                  Tytuł wpisu albo materiału
+                  Zadania tekstowe: wypisz dane, narysuj, dopiero potem licz
                 </a>
                 .
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić. Nagradzaj się za skończony blok, nie za spędzony przy książce czas.
               </p>
               <p>
-                Dodaj konkretny przykład albo krótką historię.
+                Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Razem znajdziemy odpowiedź szybciej, niż myślisz. Najważniejsze: zacznij dziś, nawet od pięciu minut.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Większość uczniów nie ma problemu z głową, tylko z metodą nauki. Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach. Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju.
               </p>
-              <h2 id="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+              <h2 id="ortografia-w-praktyce-o-u-rz-z-i-kilka-sprytnych-skojarzen">
+                Ortografia w praktyce: ó, u, rz, ż i kilka sprytnych skojarzeń
               </h2>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić. Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki. Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać. Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem.
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu. Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Tu wpisz krótki tekst
+                Notatki z zajęć
               </p>
               <p>
                 <a href="#" target="_blank" rel="noopener">
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka.
                 </a>
-                {" Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia."}
+                {" Zadawaj pytania, nawet te, które wydają ci się oczywiste. Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy."}
               </p>
               <p>
-                {"Podpis "}
+                {"Wujo Kacper "}
                 <a href="#">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Pierwszy tydzień w nowej szkole: jak się nie zgubić
                 </a>
-                {" Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze."}
+                {" Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach. Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu."}
               </p>
               <p>
-                {"Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. "}
+                {"Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem? Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć. "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Zobacz więcej
                 </a>
-                {" Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. "}
+                {" Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca. Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie. "}
                 <Link href="/newsletter/">
                   newsletter
                 </Link>
                 .
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń. Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu. Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa.
               </p>
               <figure style={{ "--w": "1000px" } as CSSProperties}>
-                <img width="1400" height="433" loading="lazy" decoding="async" alt="" src={placeholder(1400, 433, "Tu zdjęcie")} />
+                <img width="1400" height="433" loading="lazy" decoding="async" alt="" src={placeholder(1400, 433, "Tu zdjęcie", "learn-6")} />
               </figure>
-              <h2 id="">
-                Tu wpisz nagłówek sekcji
+              <h2 id="sprawdz-sie">
+                Sprawdź się
               </h2>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić. Nagradzaj się za skończony blok, nie za spędzony przy książce czas.
               </p>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Razem znajdziemy odpowiedź szybciej, niż myślisz. Najważniejsze: zacznij dziś, nawet od pięciu minut. Większość uczniów nie ma problemu z głową, tylko z metodą nauki.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy. Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju. Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki. Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz. A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać.
               </p>
               <ol>
                 <li>
-                  Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem.
                 </li>
                 <li>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu.
                 </li>
                 <li>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
                 </li>
               </ol>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka. Zadawaj pytania, nawet te, które wydają ci się oczywiste.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy. Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach. Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu. Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem?
               </p>
-              <h2 id="">
-                Tytuł wpisu albo materiału
+              <h2 id="jak-zapamietac-tabliczke-mnozenia-bez-wkuwania-na-pamiec">
+                Jak zapamiętać tabliczkę mnożenia bez wkuwania na pamięć
               </h2>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć. Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca.
               </p>
               <p>
-                {"Podpis "}
+                {"Telefon w drugim pokoju "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Czytaj dalej
                 </a>
-                {" Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach."}
+                {" Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie. Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie."}
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń.
               </p>
               <p>
-                {"Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. "}
+                {"Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu. Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa. "}
                 <a href="#" target="_blank" rel="noopener">
                   Dowiedz się więcej
                 </a>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                {" "}
+                Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Nagradzaj się za skończony blok, nie za spędzony przy książce czas. Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia. Razem znajdziemy odpowiedź szybciej, niż myślisz. Najważniejsze: zacznij dziś, nawet od pięciu minut.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Większość uczniów nie ma problemu z głową, tylko z metodą nauki. Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy.
               </p>
               <figure style={{ "--w": "1000px" } as CSSProperties}>
-                <img width="1400" height="1364" loading="lazy" decoding="async" alt="" src={placeholder(1400, 1364, "Tu zdjęcie")} />
+                <img width="1400" height="1364" loading="lazy" decoding="async" alt="" src={placeholder(1400, 1364, "Tu zdjęcie", "learn-7")} />
               </figure>
-              <h2 id="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+              <h2 id="ulamki-wcale-nie-gryza-pizza-czekolada-i-odrobina-logiki">
+                Ułamki wcale nie gryzą: pizza, czekolada i odrobina logiki
               </h2>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach. Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie.
               </p>
               <p>
-                {"Krótki tekst "}
+                {"Dwadzieścia pięć minut nauki, pięć minut przerwy "}
                 <a href="#" target="_blank" rel="noopener nofollow">
                   Akademia
                 </a>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                {" "}
+                Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć. Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić. Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz. A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać.
               </p>
               <p>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem.
               </p>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu. Za każdym razem idzie szybciej, a wiedza zostaje na dłużej. Dobre notatki są krótkie: hasło, przykład i strzałka do tego, co z czego wynika.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Przepisywanie podręcznika na czysto to ładne zajęcie, ale jeszcze nie nauka. Zadawaj pytania, nawet te, które wydają ci się oczywiste.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Nie ma głupich pytań. Są tylko rzeczy, których jeszcze razem nie rozgryźliśmy.
               </p>
               <p>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Sen to nie strata czasu, tylko moment, w którym mózg układa wiedzę na półkach. Lepiej uczyć się krótko i codziennie niż długo raz w tygodniu.
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Na koniec nauki zapisz jedno zdanie: czego się dziś nauczyłem? Takie małe podsumowanie sprawia, że jutro dużo łatwiej zacząć.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Nie porównuj się z najlepszym w klasie. Porównuj się z sobą sprzed miesiąca.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Każdy postęp się liczy, nawet jeśli dziś to tylko jedno zrozumiane zadanie. Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie.
               </p>
               <p>
-                {"Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj "}
+                {"Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń. "}
                 <em>
-                  konkretny
+                  Rysunek, schemat
                 </em>
-                {" przykład albo krótką historię."}
+                {" albo tabelka często tłumaczą więcej niż strona tekstu."}
               </p>
-              <h2 id="">
-                Tytuł wpisu albo materiału
+              <h2 id="co-zrobic-kiedy-siadasz-do-lekcji-i-nic-nie-wchodzi-do-glowy">
+                Co zrobić, kiedy siadasz do lekcji i nic nie wchodzi do głowy
               </h2>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa. Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Nagradzaj się za skończony blok, nie za spędzony przy książce czas. Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                Razem znajdziemy odpowiedź szybciej, niż myślisz. Najważniejsze: zacznij dziś, nawet od pięciu minut.
               </p>
               <p>
-                Tu wpisz krótki tekst
+                Jedno zadanie naraz
               </p>
               <ul>
                 <li>
-                  Tu krótki tekst
+                  Powtórka po jednym dniu
                 </li>
                 <li>
-                  Krótki podpis
+                  Powtórka po tygodniu
                 </li>
                 <li>
-                  Ten akapit to miejsce na Twoje doświadczenia.
+                  Większość uczniów nie ma problemu z głową, tylko z metodą nauki.
                 </li>
                 <li>
-                  Etykieta
+                  Zeszyt błędów pod ręką
                 </li>
                 <li>
-                  Tu wpisz krótki tekst
+                  Szklanka wody na biurku
                 </li>
                 <li>
-                  Etykieta
+                  Na koniec jedno zdanie podsumowania
                 </li>
               </ul>
               <p>
-                Tu wpisz krótki tekst
+                Notatki z zajęć
               </p>
               <p>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy. Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci. To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach. Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju.
               </p>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć.
               </p>
               <p>
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Błąd nie jest dowodem, że się nie nadajesz. Jest mapą, która pokazuje, gdzie skręcić. Spróbuj wytłumaczyć temat młodszemu rodzeństwu albo pluszakowi z półki.
               </p>
               <p>
-                {"Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. "}
+                {"Jeśli potrafisz powiedzieć coś prostymi słowami, to znaczy, że naprawdę to rozumiesz. A jeśli się zacinasz, właśnie znalazłeś lukę, którą warto załatać. Powtórki rozłożone w czasie działają lepiej niż jedna długa noc przed sprawdzianem. "}
                 <a href="#" target="_blank" rel="noopener">
                   Sklep
                 </a>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                {" "}
+                Wystarczy wrócić do materiału po jednym dniu, po trzech dniach i po tygodniu.
               </p>
             </div>
           </div>
@@ -788,7 +797,7 @@ export function ArticlePage() {
                 </span>
               </p>
               <p className="subscribe-card__blurb" data-astro-cid-ang57ost="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Krótkie wyjaśnienia, triki, ciekawostki i mini-lekcje, prosto na maila. Nauka bez spiny.
               </p>
               <form className="subscribe-form subscribe-form--stacked subscribe-form--light" method="post" data-subscribe="" data-astro-cid-7u2mu3qg="">
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" className="subscribe-form__hp" aria-hidden="true" data-astro-cid-7u2mu3qg="" />
@@ -804,7 +813,7 @@ export function ArticlePage() {
                 <p className="subscribe-form__status" role="status" aria-live="polite" data-astro-cid-7u2mu3qg="" />
               </form>
               <p className="subscribe-card__note" data-astro-cid-ang57ost="">
-                {"Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. "}
+                {"Możesz się wypisać w każdej chwili. Zapisując się, akceptujesz "}
                 <Link href="/privacy-policy/" data-astro-cid-ang57ost="">
                   politykę prywatności
                 </Link>
@@ -812,54 +821,54 @@ export function ArticlePage() {
               </p>
             </aside>
             <div className="article__toc" data-astro-cid-km42ov5h="">
-              <nav className="toc" data-astro-cid-p33bl5ka="" aria-label="Link">
+              <nav className="toc" data-astro-cid-p33bl5ka="" aria-label="Spis treści">
                 <p className="toc__title" data-astro-cid-p33bl5ka="">
                   W tym artykule:
                 </p>
                 <ol className="toc__list" data-astro-cid-p33bl5ka="">
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#why-fun-helps-beat-boredom-at-work-the-science-of-play-and-productivity" data-astro-cid-p33bl5ka="">
-                      Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                    <a href="#porownuj-sie-z-soba-sprzed-miesiaca" data-astro-cid-p33bl5ka="">
+                      Porównuj się z sobą sprzed miesiąca
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#how-to-make-your-work-actually-fun" data-astro-cid-p33bl5ka="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                    <a href="#telefon-a-nauka-jak-sie-nie-rozpraszac-kiedy-wszystko-pika" data-astro-cid-p33bl5ka="">
+                      Telefon a nauka: jak się nie rozpraszać, kiedy wszystko pika
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#1-find-your-own-play-personality" data-astro-cid-p33bl5ka="">
-                      Tytuł wpisu albo materiału
+                    <a href="#geometria-na-kartce-w-kratke-najpierw-rysunek-potem-rachunki" data-astro-cid-p33bl5ka="">
+                      Geometria na kartce w kratkę: najpierw rysunek, potem rachunki
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#2-ask-yourself-what-would-this-look-like-if-it-were-fun" data-astro-cid-p33bl5ka="">
-                      Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                    <a href="#potegi-i-pierwiastki-bez-paniki" data-astro-cid-p33bl5ka="">
+                      Potęgi i pierwiastki bez paniki
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#3-craft-your-productivity-playlist" data-astro-cid-p33bl5ka="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                    <a href="#ortografia-w-praktyce-o-u-rz-z-i-kilka-sprytnych-skojarzen" data-astro-cid-p33bl5ka="">
+                      Ortografia w praktyce: ó, u, rz, ż i kilka sprytnych skojarzeń
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#4-seek-out-side-quests" data-astro-cid-p33bl5ka="">
-                      Tu wpisz nagłówek sekcji
+                    <a href="#sprawdz-sie" data-astro-cid-p33bl5ka="">
+                      Sprawdź się
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#5-set-yourself-a-challenge" data-astro-cid-p33bl5ka="">
-                      Tytuł wpisu albo materiału
+                    <a href="#jak-zapamietac-tabliczke-mnozenia-bez-wkuwania-na-pamiec" data-astro-cid-p33bl5ka="">
+                      Jak zapamiętać tabliczkę mnożenia bez wkuwania na pamięć
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#6-enjoy-the-process-not-the-outcome" data-astro-cid-p33bl5ka="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                    <a href="#ulamki-wcale-nie-gryza-pizza-czekolada-i-odrobina-logiki" data-astro-cid-p33bl5ka="">
+                      Ułamki wcale nie gryzą: pizza, czekolada i odrobina logiki
                     </a>
                   </li>
                   <li data-astro-cid-p33bl5ka="">
-                    <a href="#7-create-your-own-playlist" data-astro-cid-p33bl5ka="">
-                      Tytuł wpisu albo materiału
+                    <a href="#co-zrobic-kiedy-siadasz-do-lekcji-i-nic-nie-wchodzi-do-glowy" data-astro-cid-p33bl5ka="">
+                      Co zrobić, kiedy siadasz do lekcji i nic nie wchodzi do głowy
                     </a>
                   </li>
                 </ol>
@@ -867,35 +876,35 @@ export function ArticlePage() {
             </div>
           </div>
         </div>
-        <section className="author-box" data-astro-cid-hbs4ykhd="" aria-label="Link">
+        <section className="author-box" data-astro-cid-hbs4ykhd="" aria-label="O autorze">
           <div className="author-box__inner" data-astro-cid-hbs4ykhd="">
             <div className="author-box__who" data-astro-cid-hbs4ykhd="">
-              <img className="author-box__avatar" width="200" height="200" loading="lazy" data-astro-cid-hbs4ykhd="" alt="" src={placeholder(200, 200, "Tu zdjęcie")} />
+              <img className="author-box__avatar" width="200" height="200" loading="lazy" data-astro-cid-hbs4ykhd="" alt="" src={placeholder(200, 200, "Tu zdjęcie", "learn-8")} />
               <p className="author-box__name" data-astro-cid-hbs4ykhd="">
                 Wujo Kacper
               </p>
             </div>
             <div className="author-box__about" data-astro-cid-hbs4ykhd="">
               <p className="author-box__bio" data-astro-cid-hbs4ykhd="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Przyjazny przewodnik po świecie wiedzy. Tłumaczy trudne zagadnienia na kilka sposobów, nie zawstydza, kiedy ktoś czegoś nie rozumie, i pomaga przygotować się do egzaminów bez niepotrzebnego straszenia.
               </p>
               <ul className="author-box__links" data-astro-cid-hbs4ykhd="">
                 <li data-astro-cid-hbs4ykhd="">
-                  <Link href="/" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <Link href="/" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Strona Wuja Kacpra">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0c2.5-2.4 3.75-5.4 3.75-9S14.5 5.4 12 3m0 18c-2.5-2.4-3.75-5.4-3.75-9S9.5 5.4 12 3M3.5 9h17m-17 6h17" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" data-astro-cid-hbs4ykhd="" />
                     </svg>
                   </Link>
                 </li>
                 <li data-astro-cid-hbs4ykhd="">
-                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="X">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4zm-1.2 17.9h1.9L7.1 4.2H5.1l11.9 16z" fill="currentColor" data-astro-cid-hbs4ykhd="" />
                     </svg>
                   </a>
                 </li>
                 <li data-astro-cid-hbs4ykhd="">
-                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Instagram">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-3.2 1.7-4.8 4.9-4.9 1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z" fill="currentColor" data-astro-cid-hbs4ykhd="" />
                     </svg>
@@ -921,7 +930,7 @@ export function ArticlePage() {
         </section>
         <section className="read-next" aria-labelledby="read-next-title" data-astro-cid-qyi3uhi5="">
           <div className="read-next__head" data-astro-cid-qyi3uhi5="">
-            <h2 className="read-next__title read-next__title--large" id="read-next-title" data-astro-cid-qyi3uhi5="">
+            <h2 className="read-next__title read-next__title--x-large" id="read-next-title" data-astro-cid-qyi3uhi5="">
               Czytaj dalej
             </h2>
             <Link className="btn btn--dark" href="/free-resources/" data-astro-cid-qyi3uhi5="">
@@ -932,22 +941,22 @@ export function ArticlePage() {
             <div className="related__grid" data-astro-cid-km42ov5h="">
               <article className="post-card post-card--related" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
                 <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "learn-9")} />
                 </Link>
                 <div className="post-card__body" data-astro-cid-jyep6blv="">
                   <h3 className="post-card__title" data-astro-cid-jyep6blv="">
                     <Link href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                      Równania krok po kroku: co robimy z jedną stroną, robimy z drugą
                     </Link>
                   </h3>
                   <p className="post-card__date" data-astro-cid-jyep6blv="">
                     <time dateTime="2025-01-29T11:22:13.000Z" data-astro-cid-jyep6blv="">
-                      1 stycznia 2025
+                      29 stycznia 2025
                     </time>
                   </p>
                   <div className="post-card__text" data-astro-cid-jyep6blv="">
                     <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                      Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                      Mieszaj typy zadań zamiast robić dwadzieścia identycznych pod rząd. Na sprawdzianie nikt nie powie ci, którego wzoru użyć, więc warto ćwiczyć wybieranie. Kiedy coś nie wychodzi, zmień sposób, a nie tylko liczbę powtórzeń. Rysunek, schemat albo tabelka często tłumaczą więcej niż strona tekstu.
                     </p>
                     <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                       Czytaj dalej
@@ -957,22 +966,22 @@ export function ArticlePage() {
               </article>
               <article className="post-card post-card--related" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
                 <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "learn-10")} />
                 </Link>
                 <div className="post-card__body" data-astro-cid-jyep6blv="">
                   <h3 className="post-card__title" data-astro-cid-jyep6blv="">
                     <Link href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                      Ile się uczyć dziennie? Krótko, ale codziennie
                     </Link>
                   </h3>
                   <p className="post-card__date" data-astro-cid-jyep6blv="">
                     <time dateTime="2025-01-21T12:00:00.000Z" data-astro-cid-jyep6blv="">
-                      1 stycznia 2025
+                      21 stycznia 2025
                     </time>
                   </p>
                   <div className="post-card__text" data-astro-cid-jyep6blv="">
                     <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                      Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                      Ucz się przy biurku, a nie w łóżku. Mózg szybko łapie, gdzie się pracuje, a gdzie odpoczywa. Zaplanuj naukę na konkretną godzinę, bo hasło „potem” ma zwyczaj nigdy nie nadchodzić. Nagradzaj się za skończony blok, nie za spędzony przy książce czas. Jeśli utkniesz na dłużej niż kwadrans, zapisz pytanie i przynieś je na zajęcia.
                     </p>
                     <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                       Czytaj dalej
@@ -982,22 +991,22 @@ export function ArticlePage() {
               </article>
               <article className="post-card post-card--related" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
                 <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "learn-11")} />
                 </Link>
                 <div className="post-card__body" data-astro-cid-jyep6blv="">
                   <h3 className="post-card__title" data-astro-cid-jyep6blv="">
                     <Link href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
-                      Dłuższy nagłówek, który opisuje tę sekcję
+                      Wypracowanie bez pustej kartki: plan w pięć minut
                     </Link>
                   </h3>
                   <p className="post-card__date" data-astro-cid-jyep6blv="">
                     <time dateTime="2025-01-06T14:00:18.000Z" data-astro-cid-jyep6blv="">
-                      1 stycznia 2025
+                      6 stycznia 2025
                     </time>
                   </p>
                   <div className="post-card__text" data-astro-cid-jyep6blv="">
                     <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                      Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                      Razem znajdziemy odpowiedź szybciej, niż myślisz. Najważniejsze: zacznij dziś, nawet od pięciu minut. Większość uczniów nie ma problemu z głową, tylko z metodą nauki. Czytanie notatek pięć razy pod rząd daje miłe złudzenie, że wszystko już umiemy. Dużo lepiej działa zamknięcie zeszytu i próba odpowiedzi z pamięci.
                     </p>
                     <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                       Czytaj dalej
@@ -1007,22 +1016,22 @@ export function ArticlePage() {
               </article>
               <article className="post-card post-card--related" style={{ "--post-card-aspect": "1.9047619047619047" } as CSSProperties} data-astro-cid-jyep6blv="">
                 <Link className="post-card__media" href="/topic-1/example-article/" tabIndex={-1} aria-hidden="true" data-astro-cid-jyep6blv="">
-                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie")} />
+                  <img width="1000" height="525" className="astro-jyep6blv" loading="lazy" decoding="async" data-astro-cid-jyep6blv="" alt="" src={placeholder(1000, 525, "Tu zdjęcie", "learn-12")} />
                 </Link>
                 <div className="post-card__body" data-astro-cid-jyep6blv="">
                   <h3 className="post-card__title" data-astro-cid-jyep6blv="">
                     <Link href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
-                      Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                      Telefon a nauka: jak się nie rozpraszać, kiedy wszystko pika
                     </Link>
                   </h3>
                   <p className="post-card__date" data-astro-cid-jyep6blv="">
                     <time dateTime="2025-01-03T14:00:30.000Z" data-astro-cid-jyep6blv="">
-                      1 stycznia 2025
+                      3 stycznia 2025
                     </time>
                   </p>
                   <div className="post-card__text" data-astro-cid-jyep6blv="">
                     <p className="post-card__excerpt" data-astro-cid-jyep6blv="">
-                      Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                      To trochę jak z jazdą na rowerze: nikt nie nauczył się jeździć, oglądając filmiki o rowerach. Zacznij od jednego krótkiego bloku: dwadzieścia pięć minut, a telefon w drugim pokoju. Po przerwie wróć do tego samego tematu i sprawdź, ile zostało w głowie. Jeśli coś uciekło, to dobra wiadomość, bo właśnie wiesz, co trzeba powtórzyć.
                     </p>
                     <Link className="post-card__more link-arrow" href="/topic-1/example-article/" data-astro-cid-jyep6blv="">
                       Czytaj dalej

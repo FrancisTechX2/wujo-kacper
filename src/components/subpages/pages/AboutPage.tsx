@@ -11,7 +11,7 @@ export function AboutPage() {
           <div className="about-hero__inner" data-astro-cid-ta2fbyqs="">
             <h1 className="about-hero__title" data-astro-cid-ta2fbyqs="">
               {"Cześć! "}
-              <img className="about-hero__ali" width="130" height="147" loading="eager" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(130, 147, "Tu zdjęcie")} />
+              <img className="about-hero__ali" width="130" height="147" loading="eager" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(130, 147, "Tu zdjęcie", "desk-1")} />
               {" Tu Wujo Kacper, przyjazny przewodnik po świecie wiedzy. "}
               <br data-astro-cid-ta2fbyqs="" />
               {"Tu możesz pytać, próbować "}
@@ -82,7 +82,7 @@ export function AboutPage() {
               </p>
             </div>
             <div className="journey__image" data-astro-cid-ta2fbyqs="">
-              <img width="831" height="1024" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(831, 1024, "Tu zdjęcie")} />
+              <img width="831" height="1024" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(831, 1024, "Tu zdjęcie", "desk-2")} />
             </div>
           </div>
         </section>
@@ -104,7 +104,7 @@ export function AboutPage() {
                   </p>
                 </div>
                 <div className="timeline__icon" data-astro-cid-ta2fbyqs="">
-                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona")} />
+                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona", "desk-3")} />
                 </div>
               </div>
             </div>
@@ -123,7 +123,7 @@ export function AboutPage() {
                   </p>
                 </div>
                 <div className="timeline__icon" data-astro-cid-ta2fbyqs="">
-                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona")} />
+                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona", "desk-4")} />
                 </div>
               </div>
             </div>
@@ -154,7 +154,7 @@ export function AboutPage() {
                   </p>
                 </div>
                 <div className="timeline__icon" data-astro-cid-ta2fbyqs="">
-                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona")} />
+                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona", "desk-5")} />
                 </div>
               </div>
             </div>
@@ -188,7 +188,7 @@ export function AboutPage() {
                   </p>
                 </div>
                 <div className="timeline__icon" data-astro-cid-ta2fbyqs="">
-                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona")} />
+                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona", "desk-6")} />
                 </div>
               </div>
             </div>
@@ -210,12 +210,12 @@ export function AboutPage() {
                   </p>
                   <figure className="timeline__video" data-astro-cid-ta2fbyqs="">
                     <div className="timeline__frame" data-astro-cid-ta2fbyqs="">
-                      <iframe loading="lazy" data-astro-cid-ta2fbyqs="" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ece5e1;color:#54505b;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
+                      <iframe loading="lazy" data-astro-cid-ta2fbyqs="" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ddd0bf;color:#47414d;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
                     </div>
                   </figure>
                 </div>
                 <div className="timeline__icon" data-astro-cid-ta2fbyqs="">
-                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona")} />
+                  <img width="144" height="144" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(144, 144, "Tu ikona", "desk-7")} />
                 </div>
               </div>
             </div>
@@ -248,17 +248,17 @@ export function AboutPage() {
             </li>
             <li data-astro-cid-ta2fbyqs="">
               <a href="#" target="_blank" rel="noopener" data-astro-cid-ta2fbyqs="">
-                <img width="756" height="320" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(756, 320, "Tu zdjęcie")} />
+                <img width="756" height="320" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(756, 320, "Tu zdjęcie", "desk-8")} />
               </a>
             </li>
             <li data-astro-cid-ta2fbyqs="">
               <a href="#" target="_blank" rel="noopener" data-astro-cid-ta2fbyqs="">
-                <img width="756" height="320" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(756, 320, "Tu zdjęcie")} />
+                <img width="756" height="320" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(756, 320, "Tu zdjęcie", "desk-9")} />
               </a>
             </li>
             <li data-astro-cid-ta2fbyqs="">
               <a href="#" target="_blank" rel="noopener" data-astro-cid-ta2fbyqs="">
-                <img width="756" height="320" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(756, 320, "Tu zdjęcie")} />
+                <img width="756" height="320" loading="lazy" data-astro-cid-ta2fbyqs="" alt="" src={placeholder(756, 320, "Tu zdjęcie", "desk-10")} />
               </a>
             </li>
           </ul>

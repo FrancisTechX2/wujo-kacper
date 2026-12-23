@@ -42,19 +42,19 @@ export function CookiePolicyPage() {
               </a>
               .
             </p>
-            <h3 id="">
+            <h2>
               <strong>
                 Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia
               </strong>
-            </h3>
+            </h2>
             <p>
               Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Nagłówek tej sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Czas przechowywania:
             </p>
@@ -72,32 +72,32 @@ export function CookiePolicyPage() {
                 Tu wpisz krótki tekst
               </li>
             </ul>
-            <h3 id="">
+            <h2>
+              <strong>
+                Dłuższy nagłówek, który opisuje tę sekcję
+              </strong>
+            </h2>
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
             </h3>
-            <h4 id="">
-              <strong>
-                Dłuższy nagłówek, który opisuje tę sekcję
-              </strong>
-            </h4>
             <p>
               Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
             </p>
-            <h4 id="">
+            <h3>
               Tytuł artykułu
-            </h4>
+            </h3>
             <p>
               Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
               <br />
               Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
             </p>
@@ -119,29 +119,29 @@ export function CookiePolicyPage() {
                 Tu krótki tekst
               </li>
             </ul>
-            <h4 id="">
+            <h3>
               <strong>
                 Tu wpisz nagłówek sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
               <br />
               Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
             </p>
@@ -169,27 +169,27 @@ export function CookiePolicyPage() {
                 Ten akapit to miejsce na Twoje doświadczenia.
               </li>
             </ul>
-            <h4 id="">
+            <h3>
               <strong>
                 Nagłówek
               </strong>
-            </h4>
+            </h3>
             <p>
               Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł wpisu albo materiału
               </strong>
-            </h4>
+            </h3>
             <p>
               Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
               </strong>
-            </h4>
+            </h3>
             <p>
               Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
               <br />
@@ -249,29 +249,29 @@ export function CookiePolicyPage() {
                 Krótki tekst
               </li>
             </ul>
-            <h4 id="">
+            <h3>
               <strong>
                 Tu wpisz nagłówek sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
               <br />
               Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł wpisu albo materiału
               </strong>
-            </h4>
+            </h3>
             <p>
               Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
             </p>
@@ -285,11 +285,11 @@ export function CookiePolicyPage() {
               </a>
               .
             </p>
-            <h3 id="">
+            <h2>
               <strong>
                 Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
               </strong>
-            </h3>
+            </h2>
             <p>
               Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
             </p>
@@ -308,11 +308,11 @@ export function CookiePolicyPage() {
             <p>
               Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tu wpisz nagłówek sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
             </p>
@@ -356,11 +356,11 @@ export function CookiePolicyPage() {
             <p>
               Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               {"Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. "}
               <a href="#" target="_blank" rel="noopener">
@@ -391,11 +391,11 @@ export function CookiePolicyPage() {
               </a>
               {" Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat."}
             </p>
-            <h3 id="">
+            <h2>
               <strong>
                 Tu wpisz nagłówek sekcji
               </strong>
-            </h3>
+            </h2>
             <p>
               Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
             </p>
@@ -411,104 +411,104 @@ export function CookiePolicyPage() {
             <p>
               Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł wpisu albo materiału
               </strong>
-            </h4>
-            <h4 id="">
+            </h3>
+            <h3>
               <strong>
                 Tu wpisz nagłówek sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Nagłówek
               </strong>
-            </h4>
+            </h3>
             <p>
               Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł
               </strong>
-            </h4>
+            </h3>
             <p>
               Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł artykułu
               </strong>
-            </h4>
+            </h3>
             <p>
               Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł wpisu albo materiału
               </strong>
-            </h4>
+            </h3>
             <p>
               Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Dłuższy nagłówek, który opisuje tę sekcję
               </strong>
-            </h4>
+            </h3>
             <p>
               Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Nagłówek
               </strong>
-            </h4>
+            </h3>
             <p>
               Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tu wpisz nagłówek sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Tytuł
               </strong>
-            </h4>
+            </h3>
             <p>
               Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Nagłówek
               </strong>
-            </h4>
+            </h3>
             <p>
               Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
             </p>
-            <h4 id="">
+            <h3>
               <strong>
                 Nagłówek sekcji
               </strong>
-            </h4>
+            </h3>
             <p>
               Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
             </p>

@@ -20,7 +20,7 @@ export function PodcastEpisodePage() {
                 </a>
               </p>
               <h1 className="page-hero__title" data-astro-cid-75ysl5lo="">
-                Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                Czy oceny mówią, ile jesteś wart?
               </h1>
               <div className="page-hero__meta" data-astro-cid-75ysl5lo="">
                 <img className="page-hero__avatar" width="60" height="60" loading="lazy" data-astro-cid-75ysl5lo="" alt="" src={placeholder(60, 60, "")} />
@@ -31,7 +31,7 @@ export function PodcastEpisodePage() {
                   /
                 </span>
                 <time dateTime="2024-04-20T12:05:56.000Z" data-astro-cid-75ysl5lo="">
-                  1 stycznia 2025
+                  20 kwietnia 2024
                 </time>
                 <span aria-hidden="true" data-astro-cid-75ysl5lo="">
                   /
@@ -65,16 +65,16 @@ export function PodcastEpisodePage() {
           <div className="single-cols__main" data-astro-cid-lo7nss5t="">
             <div className="episode-main" data-astro-cid-unqaxcox="">
               <div className="episode-video" data-astro-cid-unqaxcox="">
-                <iframe loading="lazy" data-astro-cid-unqaxcox="" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ece5e1;color:#54505b;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
+                <iframe loading="lazy" data-astro-cid-unqaxcox="" srcDoc={"<!doctype html><body style=\"margin:0;height:100vh;display:grid;place-items:center;background:#ddd0bf;color:#47414d;font:600 18px system-ui,sans-serif\">Tu Twój film</body>"} title="Tu Twój film" />
               </div>
               <div className="prose">
                 <p>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  W tym odcinku rozmawiamy o tym, skąd bierze się stres przed sprawdzianem i co można z nim zrobić. Bez wykładów i bez straszenia, za to z konkretnymi sposobami, które możesz sprawdzić już jutro. Odpowiadam też na pytania, które najczęściej słyszę na zajęciach. To odcinek dla uczniów, ale też dla rodziców, którzy chcą lepiej rozumieć swoje dzieci. Posłuchaj w drodze do szkoły, na spacerze albo przy zmywaniu naczyń.
                 </p>
               </div>
               <div className="connect" data-astro-cid-xoyvwzjf="">
                 <p className="connect__name" data-astro-cid-xoyvwzjf="">
-                  Tu wpisz krótki tekst
+                  Wujo Kacper
                 </p>
                 <ul className="connect__links" data-astro-cid-xoyvwzjf="">
                   <li data-astro-cid-xoyvwzjf="">
@@ -132,7 +132,7 @@ export function PodcastEpisodePage() {
               <p className="transcript" data-astro-cid-xoyvwzjf="">
                 <a className="transcript__link" href="#" target="_blank" rel="noopener" data-astro-cid-xoyvwzjf="">
                   <img width="16" height="17" loading="lazy" data-astro-cid-xoyvwzjf="" src="/theme/download.svg" alt="" />
-                  Tytuł wpisu albo materiału
+                  Stres przed sprawdzianem: skąd się bierze i co z nim zrobić
                 </a>
               </p>
             </div>
@@ -142,12 +142,12 @@ export function PodcastEpisodePage() {
               <aside className="sticky-box__card" aria-labelledby="podcast-box-title" data-astro-cid-qlkxpqgg="">
                 <div className="podcast-box__heading" data-astro-cid-unqaxcox="">
                   <h2 id="podcast-box-title" data-astro-cid-unqaxcox="">
-                    Nagłówek
+                    Pogadajmy z Wujem
                   </h2>
                   <p data-astro-cid-unqaxcox="">
-                    {"Tekst "}
+                    {"z "}
                     <span data-astro-cid-unqaxcox="">
-                      Wujo Kacper
+                      Wujem Kacprem
                     </span>
                   </p>
                 </div>
@@ -188,22 +188,22 @@ export function PodcastEpisodePage() {
           <section className="band band--hero podcast-promo podcast-promo--band" data-astro-cid-o22abgcx="">
             <div className="podcast-promo__cols" data-astro-cid-o22abgcx="">
               <div className="podcast-promo__phone" aria-hidden="true" data-astro-cid-o22abgcx="">
-                <img width="824" height="1024" loading="lazy" data-astro-cid-o22abgcx="" alt="" src={placeholder(824, 1024, "Tu zdjęcie")} />
+                <img width="824" height="1024" loading="lazy" data-astro-cid-o22abgcx="" alt="" src={placeholder(824, 1024, "Tu zdjęcie", "podcast-1")} />
               </div>
               <div className="podcast-promo__text" data-astro-cid-o22abgcx="">
                 <div className="podcast-promo__heading" data-astro-cid-o22abgcx="">
                   <h2 className="podcast-promo__title" data-astro-cid-o22abgcx="true">
-                    Nagłówek
+                    Pogadajmy z&nbsp;Wujem
                   </h2>
                   <p className="podcast-promo__with" data-astro-cid-o22abgcx="">
                     <span data-astro-cid-o22abgcx="">
-                      Tekst
+                      z
                     </span>
-                    {" Wujo Kacper"}
+                    {" Wujem Kacprem"}
                   </p>
                 </div>
                 <p className="podcast-promo__blurb" data-astro-cid-o22abgcx="">
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Rozmawiamy o ocenach, o tym, co naprawdę mierzą, a czego nie mierzą wcale. Jest też trochę o motywacji, która nie spada z nieba, za to lubi się budować z małych kroków.
                 </p>
                 <ul className="podcast-promo__platforms" data-astro-cid-o22abgcx="">
                   <li data-astro-cid-o22abgcx="">
@@ -234,7 +234,7 @@ export function PodcastEpisodePage() {
             <div className="container carousel__head carousel__head--plain" data-astro-cid-oulirr76="">
               <div className="carousel__heading" data-astro-cid-oulirr76="">
                 <h2 className="carousel__title carousel__title--plain" id="listen-next-title" data-astro-cid-oulirr76="">
-                  Nagłówek sekcji
+                  Polecane odcinki
                 </h2>
               </div>
               <div className="carousel__controls" data-astro-cid-oulirr76="">
@@ -247,17 +247,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-2")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-04-08T11:56:40.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          8 kwietnia 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach
+                          Jedno zadanie na ten tydzień
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -269,17 +269,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-3")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-04-08T11:49:29.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          8 kwietnia 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Rodzic, dziecko i zadanie domowe: jak się nie pokłócić
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -291,17 +291,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-4")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-03-21T15:21:45.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          21 marca 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Nuda na lekcji: wróg czy sygnał?
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -313,17 +313,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-5")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-03-14T16:10:17.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          14 marca 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Jak wybrać szkołę średnią i nie zwariować
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -335,17 +335,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-6")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-03-07T17:08:58.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          7 marca 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Prokrastynacja, czyli jutro też jest dzień
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -357,17 +357,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-7")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-02-29T17:20:54.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          29 lutego 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów
+                          Pytania od słuchaczy
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -379,17 +379,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-8")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-02-22T17:02:54.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          22 lutego 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Porażka na sprawdzianie. I co dalej?
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -401,17 +401,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-9")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-02-15T16:26:33.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          15 lutego 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia
+                          Kiedy nauczyciel tłumaczy za szybko
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -423,17 +423,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-10")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-02-08T16:28:13.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          8 lutego 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Tu wpisz dłuższy tytuł, który zajmie więcej niż jedną linijkę
+                          Ile ekranu to za dużo?
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">
@@ -445,17 +445,17 @@ export function PodcastEpisodePage() {
                 <li data-astro-cid-unqaxcox="">
                   <article className="media-card" data-astro-cid-hev3rk2g="">
                     <Link className="media-card__media" href="/podcast/example/" tabIndex={-1} aria-hidden="true" data-astro-cid-hev3rk2g="">
-                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie")} />
+                      <img width="900" height="506" className="astro-hev3rk2g" loading="lazy" decoding="async" data-astro-cid-hev3rk2g="" alt="" src={placeholder(900, 506, "Tu zdjęcie", "podcast-11")} />
                     </Link>
                     <div className="media-card__body" data-astro-cid-hev3rk2g="">
                       <p className="media-card__date" data-astro-cid-hev3rk2g="">
                         <time dateTime="2024-02-01T15:53:55.000Z" data-astro-cid-hev3rk2g="">
-                          1 stycznia 2025
+                          1 lutego 2024
                         </time>
                       </p>
                       <h3 className="media-card__title" data-astro-cid-hev3rk2g="">
                         <Link href="/podcast/example/" data-astro-cid-hev3rk2g="">
-                          Dłuższy nagłówek, który opisuje tę sekcję
+                          Nauka w grupie: kiedy pomaga, a kiedy przeszkadza
                         </Link>
                       </h3>
                       <Link className="media-card__more link-arrow" href="/podcast/example/" data-astro-cid-hev3rk2g="">

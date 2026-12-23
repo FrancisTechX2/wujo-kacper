@@ -13,7 +13,7 @@ export function NewsletterIssuePage() {
           <div className="container page-hero__inner" data-astro-cid-75ysl5lo="">
             <div className="page-hero__text" data-astro-cid-75ysl5lo="">
               <h1 className="page-hero__title" data-astro-cid-75ysl5lo="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Trzy triki na tabliczkę mnożenia
               </h1>
               <div className="page-hero__meta" data-astro-cid-75ysl5lo="">
                 <img className="page-hero__avatar" width="60" height="60" loading="lazy" data-astro-cid-75ysl5lo="" alt="" src={placeholder(60, 60, "")} />
@@ -24,7 +24,7 @@ export function NewsletterIssuePage() {
                   /
                 </span>
                 <time dateTime="2023-07-23T11:16:13.000Z" data-astro-cid-75ysl5lo="">
-                  1 stycznia 2025
+                  23 lipca 2023
                 </time>
                 <span aria-hidden="true" data-astro-cid-75ysl5lo="">
                   /
@@ -57,207 +57,217 @@ export function NewsletterIssuePage() {
           <div className="single-cols__main" data-astro-cid-lo7nss5t="">
             <div className="prose">
               <p>
-                Krótki tekst
+                Trik tygodnia
               </p>
               <p>
-                {"Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                {"Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia. "}
                 <a href="#" target="_blank" rel="noopener">
                   <em>
-                    Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                    Pierwszy: mnożenie przez dziewięć na palcach. Zagnij palec o numerze mnożnika, a palce po lewej to dziesiątki, po prawej jedności.
                   </em>
                 </a>
-                {" Tekst "}
+                {" Ciekawostka "}
                 <a href="#" target="_blank" rel="noopener">
                   YouTube
                 </a>
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                {" "}
+                Drugi: mnożenie przez pięć to połowa mnożenia przez dziesięć. Trzeci: jeśli znasz dwa razy siedem, znasz też siedem razy dwa. Kolejność nie ma znaczenia. Z tymi trzema sztuczkami połowa tabliczki robi się sama. Zadanie na ten tydzień: wybierz jeden rząd tabliczki i powtarzaj go codziennie przez dwie minuty.
               </p>
               <p>
                 ​
+                {" "}
                 <a href="#" target="_blank" rel="noopener">
                   <em>
                     Akademia
                   </em>
                 </a>
-                {" Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda."}
+                {" Odpowiedz na tego maila i daj znać, który rząd wybrałeś. Czytam każdą wiadomość, nawet jeśli odpowiedź zajmuje mi chwilę. Ciekawostka tygodnia: słowo „matematyka” pochodzi od greckiego słowa oznaczającego wiedzę albo naukę. Polecajka: kartki do fiszek. Z jednej strony pytanie, z drugiej odpowiedź, i można ćwiczyć w autobusie."}
               </p>
               <p>
-                {"Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. "}
+                {"Dla rodziców: zamiast pytać „co było w szkole?”, zapytaj „czego ciekawego się dziś dowiedziałeś?”. Odpowiedź zwykle jest dłuższa niż jedno słowo. "}
                 <em>
-                  Etykieta
+                  Zadanie na ten tydzień
                 </em>
-                {" Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. "}
+                {" To wszystko na dziś. Do usłyszenia za tydzień! Newsletter przychodzi raz w tygodniu, krótko i na temat. "}
                 <em>
-                  Tu krótki tekst
+                  Dla rodziców
                 </em>
-                {" Tekst "}
+                {" Polecajka "}
                 <em>
-                  Podpis
+                  Trik tygodnia
                 </em>
-                {"Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. "}
+                {" "}
+                {"Każdy numer to jeden trik, jedna ciekawostka i jedno małe zadanie. Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia. Pierwszy: mnożenie przez dziewięć na palcach. Zagnij palec o numerze mnożnika, a palce po lewej to dziesiątki, po prawej jedności. "}
                 <em>
-                  Etykieta
+                  Ciekawostka
                 </em>
-                {" Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. "}
+                {" Drugi: mnożenie przez pięć to połowa mnożenia przez dziesięć. Trzeci: jeśli znasz dwa razy siedem, znasz też siedem razy dwa. Kolejność nie ma znaczenia. "}
                 <em>
-                  Tu wpisz krótki tekst
+                  Zadanie na ten tydzień
                 </em>
                 .
               </p>
               <p>
-                {"Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. "}
+                {"Z tymi trzema sztuczkami połowa tabliczki robi się sama. "}
                 <a href="#" target="_blank" rel="noopener">
-                  Nagłówek tej sekcji
+                  Najnowszy numer
                 </a>
-                {" Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. "}
+                {" Zadanie na ten tydzień: wybierz jeden rząd tabliczki i powtarzaj go codziennie przez dwie minuty. Odpowiedz na tego maila i daj znać, który rząd wybrałeś. Czytam każdą wiadomość, nawet jeśli odpowiedź zajmuje mi chwilę. Ciekawostka tygodnia: słowo „matematyka” pochodzi od greckiego słowa oznaczającego wiedzę albo naukę. "}
                 <em>
-                  Tu krótki tekst
+                  Dla rodziców
                 </em>
-                {" Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię."}
+                {" Polecajka: kartki do fiszek. Z jednej strony pytanie, z drugiej odpowiedź, i można ćwiczyć w autobusie."}
               </p>
               <p>
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Dla rodziców: zamiast pytać „co było w szkole?”, zapytaj „czego ciekawego się dziś dowiedziałeś?”. Odpowiedź zwykle jest dłuższa niż jedno słowo. To wszystko na dziś. Do usłyszenia za tydzień! Newsletter przychodzi raz w tygodniu, krótko i na temat.
               </p>
               <p>
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Każdy numer to jeden trik, jedna ciekawostka i jedno małe zadanie. Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia. Pierwszy: mnożenie przez dziewięć na palcach. Zagnij palec o numerze mnożnika, a palce po lewej to dziesiątki, po prawej jedności. Drugi: mnożenie przez pięć to połowa mnożenia przez dziesięć. Trzeci: jeśli znasz dwa razy siedem, znasz też siedem razy dwa. Kolejność nie ma znaczenia. Z tymi trzema sztuczkami połowa tabliczki robi się sama.
               </p>
               <p>
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Zadanie na ten tydzień: wybierz jeden rząd tabliczki i powtarzaj go codziennie przez dwie minuty. Odpowiedz na tego maila i daj znać, który rząd wybrałeś. Czytam każdą wiadomość, nawet jeśli odpowiedź zajmuje mi chwilę.
               </p>
               <ol>
                 <li>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Ciekawostka tygodnia: słowo „matematyka” pochodzi od greckiego słowa oznaczającego wiedzę albo naukę.
                 </li>
                 <li>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                  Polecajka: kartki do fiszek. Z jednej strony pytanie, z drugiej odpowiedź, i można ćwiczyć w autobusie.
                 </li>
                 <li>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Dla rodziców: zamiast pytać „co było w szkole?”, zapytaj „czego ciekawego się dziś dowiedziałeś?”.
                 </li>
                 <li>
-                  Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                  Odpowiedź zwykle jest dłuższa niż jedno słowo. To wszystko na dziś. Do usłyszenia za tydzień! Newsletter przychodzi raz w tygodniu, krótko i na temat.
                 </li>
                 <li>
-                  Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Każdy numer to jeden trik, jedna ciekawostka i jedno małe zadanie. Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia.
                 </li>
                 <li>
-                  Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                  Pierwszy: mnożenie przez dziewięć na palcach. Zagnij palec o numerze mnożnika, a palce po lewej to dziesiątki, po prawej jedności. Drugi: mnożenie przez pięć to połowa mnożenia przez dziesięć.
                 </li>
                 <li>
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                  Trzeci: jeśli znasz dwa razy siedem, znasz też siedem razy dwa. Kolejność nie ma znaczenia. Z tymi trzema sztuczkami połowa tabliczki robi się sama. Zadanie na ten tydzień: wybierz jeden rząd tabliczki i powtarzaj go codziennie przez dwie minuty.
                 </li>
                 <li>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                  Odpowiedz na tego maila i daj znać, który rząd wybrałeś. Czytam każdą wiadomość, nawet jeśli odpowiedź zajmuje mi chwilę. Ciekawostka tygodnia: słowo „matematyka” pochodzi od greckiego słowa oznaczającego wiedzę albo naukę.
                 </li>
                 <li>
-                  Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Polecajka: kartki do fiszek. Z jednej strony pytanie, z drugiej odpowiedź, i można ćwiczyć w autobusie. Dla rodziców: zamiast pytać „co było w szkole?”, zapytaj „czego ciekawego się dziś dowiedziałeś?”.
                 </li>
                 <li>
-                  Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                  Odpowiedź zwykle jest dłuższa niż jedno słowo. To wszystko na dziś. Do usłyszenia za tydzień! Newsletter przychodzi raz w tygodniu, krótko i na temat.
                 </li>
               </ol>
               <p>
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Każdy numer to jeden trik, jedna ciekawostka i jedno małe zadanie. Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia.
               </p>
               <p>
-                {"Tu krótki tekst "}
+                {"Polecajka "}
                 <a href="#" target="_blank" rel="noopener">
-                  Nagłówek tej sekcji
+                  W tym numerze
                 </a>
-                {" Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. "}
+                {" Pierwszy: mnożenie przez dziewięć na palcach. Zagnij palec o numerze mnożnika, a palce po lewej to dziesiątki, po prawej jedności. "}
                 <a href="#" target="_blank" rel="noopener">
-                  Tytuł wpisu albo materiału
+                  Ułamki na pizzy
                 </a>
-                {" Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów."}
+                {" Drugi: mnożenie przez pięć to połowa mnożenia przez dziesięć. Trzeci: jeśli znasz dwa razy siedem, znasz też siedem razy dwa. Kolejność nie ma znaczenia. Z tymi trzema sztuczkami połowa tabliczki robi się sama."}
               </p>
               <p>
-                Tu krótki tekst
+                Trik tygodnia
               </p>
               <p>
-                Podpis
+                Ciekawostka
               </p>
-              <h2 id="">
+              <h2>
                 <strong>
-                  Tytuł wpisu albo materiału
+                  Jak zacząć, kiedy nie chce się zacząć
                 </strong>
               </h2>
               <ol>
                 <li>
                   ​
+                  {" "}
                   <a href="#" target="_blank" rel="noopener">
-                    Tytuł wpisu albo materiału
+                    Fiszki: najtańsze narzędzie do nauki
                   </a>
-                  {" Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl."}
+                  {" Zadanie na ten tydzień: wybierz jeden rząd tabliczki i powtarzaj go codziennie przez dwie minuty. Odpowiedz na tego maila i daj znać, który rząd wybrałeś. Czytam każdą wiadomość, nawet jeśli odpowiedź zajmuje mi chwilę."}
                 </li>
                 <li>
                   ​
+                  {" "}
                   <a href="#" target="_blank" rel="noopener">
-                    Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                    Plan powtórek na ferie
                   </a>
-                  {" Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze."}
+                  {" Ciekawostka tygodnia: słowo „matematyka” pochodzi od greckiego słowa oznaczającego wiedzę albo naukę. Polecajka: kartki do fiszek. Z jednej strony pytanie, z drugiej odpowiedź, i można ćwiczyć w autobusie."}
                 </li>
                 <li>
-                  {"Podpis "}
+                  {"Zadanie na ten tydzień "}
                   <a href="#" target="_blank" rel="noopener">
-                    Ten akapit to miejsce na Twoje doświadczenia.
+                    Dlaczego warto się mylić
                   </a>
-                  {" Podpis "}
+                  {" Dla rodziców "}
                   <em>
-                    Krótki podpis
+                    Polecajka
                   </em>
-                  {" Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. "}
+                  {" Dla rodziców: zamiast pytać „co było w szkole?”, zapytaj „czego ciekawego się dziś dowiedziałeś?”. Odpowiedź zwykle jest dłuższa niż jedno słowo. To wszystko na dziś. Do usłyszenia za tydzień! "}
                   <em>
-                    {"Etykieta "}
+                    {"Trik tygodnia "}
                   </em>
-                  Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                  {" "}
+                  Newsletter przychodzi raz w tygodniu, krótko i na temat.
                 </li>
                 <li>
-                  {"Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                  {"Każdy numer to jeden trik, jedna ciekawostka i jedno małe zadanie. "}
                   <a href="#" target="_blank" rel="noopener">
                     Dowiedz się więcej
                   </a>
-                  {" Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda."}
+                  {" Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia. Pierwszy: mnożenie przez dziewięć na palcach. Zagnij palec o numerze mnożnika, a palce po lewej to dziesiątki, po prawej jedności. Drugi: mnożenie przez pięć to połowa mnożenia przez dziesięć. Trzeci: jeśli znasz dwa razy siedem, znasz też siedem razy dwa. Kolejność nie ma znaczenia."}
                 </li>
                 <li>
-                  {"Tu wpisz krótki tekst "}
+                  {"Ciekawostka "}
                   <a href="#" target="_blank" rel="noopener">
                     <em>
-                      Tytuł wpisu albo materiału
+                      Procenty na wyprzedaży
                     </em>
                   </a>
-                  {"Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. "}
+                  {" "}
+                  {"Z tymi trzema sztuczkami połowa tabliczki robi się sama. Zadanie na ten tydzień: wybierz jeden rząd tabliczki i powtarzaj go codziennie przez dwie minuty. Odpowiedz na tego maila i daj znać, który rząd wybrałeś. "}
                   <a href="#" target="_blank" rel="noopener">
-                    Tytuł wpisu albo materiału
+                    Pięć minut dziennie z językiem obcym
                   </a>
-                  {"Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                  {" "}
+                  {"Czytam każdą wiadomość, nawet jeśli odpowiedź zajmuje mi chwilę. Ciekawostka tygodnia: słowo „matematyka” pochodzi od greckiego słowa oznaczającego wiedzę albo naukę. Polecajka: kartki do fiszek. Z jednej strony pytanie, z drugiej odpowiedź, i można ćwiczyć w autobusie. "}
                   <em>
                     <a href="#" target="_blank" rel="noopener">
                       Link
                     </a>
                     {" "}
                   </em>
-                  Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  {" "}
+                  Dla rodziców: zamiast pytać „co było w szkole?”, zapytaj „czego ciekawego się dziś dowiedziałeś?”.
                 </li>
               </ol>
-              <h2 id="">
+              <h2>
                 <strong>
-                  Nagłówek sekcji
+                  Najnowszy numer
                 </strong>
               </h2>
               <p>
                 {"📚 "}
                 <a href="#" target="_blank" rel="noopener">
-                  {"Tytuł wpisu albo materiału "}
+                  {"Sen to też nauka "}
                 </a>
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                {" "}
+                Odpowiedź zwykle jest dłuższa niż jedno słowo. To wszystko na dziś. Do usłyszenia za tydzień!
               </p>
-              <h2 id="">
+              <h2>
                 <strong>
-                  Nagłówek tej sekcji
+                  W tym numerze
                 </strong>
               </h2>
               <blockquote>
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Newsletter przychodzi raz w tygodniu, krótko i na temat. Każdy numer to jeden trik, jedna ciekawostka i jedno małe zadanie. Cześć! Tu Wujo Kacper z nową porcją nauki bez spiny. W tym tygodniu mam dla ciebie trzy szybkie triki na tabliczkę mnożenia.
               </blockquote>
             </div>
           </div>
@@ -272,7 +282,7 @@ export function NewsletterIssuePage() {
                 </span>
               </p>
               <p className="subscribe-card__blurb" data-astro-cid-ang57ost="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Krótkie wyjaśnienia, triki, ciekawostki i mini-lekcje, prosto na maila. Nauka bez spiny.
               </p>
               <form className="subscribe-form subscribe-form--stacked subscribe-form--light" method="post" data-subscribe="" data-astro-cid-7u2mu3qg="">
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" className="subscribe-form__hp" aria-hidden="true" data-astro-cid-7u2mu3qg="" />
@@ -288,7 +298,7 @@ export function NewsletterIssuePage() {
                 <p className="subscribe-form__status" role="status" aria-live="polite" data-astro-cid-7u2mu3qg="" />
               </form>
               <p className="subscribe-card__note" data-astro-cid-ang57ost="">
-                {"Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. "}
+                {"Możesz się wypisać w każdej chwili. Zapisując się, akceptujesz "}
                 <Link href="/privacy-policy/" data-astro-cid-ang57ost="">
                   politykę prywatności
                 </Link>
@@ -297,35 +307,35 @@ export function NewsletterIssuePage() {
             </aside>
           </div>
         </div>
-        <section className="author-box" data-astro-cid-hbs4ykhd="" aria-label="Link">
+        <section className="author-box" data-astro-cid-hbs4ykhd="" aria-label="O autorze">
           <div className="author-box__inner" data-astro-cid-hbs4ykhd="">
             <div className="author-box__who" data-astro-cid-hbs4ykhd="">
-              <img className="author-box__avatar" width="200" height="200" loading="lazy" data-astro-cid-hbs4ykhd="" alt="" src={placeholder(200, 200, "Tu zdjęcie")} />
+              <img className="author-box__avatar" width="200" height="200" loading="lazy" data-astro-cid-hbs4ykhd="" alt="" src={placeholder(200, 200, "Tu zdjęcie", "news-1")} />
               <p className="author-box__name" data-astro-cid-hbs4ykhd="">
                 Wujo Kacper
               </p>
             </div>
             <div className="author-box__about" data-astro-cid-hbs4ykhd="">
               <p className="author-box__bio" data-astro-cid-hbs4ykhd="">
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Przyjazny przewodnik po świecie wiedzy. Tłumaczy trudne zagadnienia na kilka sposobów, nie zawstydza, kiedy ktoś czegoś nie rozumie, i pomaga przygotować się do egzaminów bez niepotrzebnego straszenia.
               </p>
               <ul className="author-box__links" data-astro-cid-hbs4ykhd="">
                 <li data-astro-cid-hbs4ykhd="">
-                  <Link href="/" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <Link href="/" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Strona Wuja Kacpra">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0c2.5-2.4 3.75-5.4 3.75-9S14.5 5.4 12 3m0 18c-2.5-2.4-3.75-5.4-3.75-9S9.5 5.4 12 3M3.5 9h17m-17 6h17" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" data-astro-cid-hbs4ykhd="" />
                     </svg>
                   </Link>
                 </li>
                 <li data-astro-cid-hbs4ykhd="">
-                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="X">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4zm-1.2 17.9h1.9L7.1 4.2H5.1l11.9 16z" fill="currentColor" data-astro-cid-hbs4ykhd="" />
                     </svg>
                   </a>
                 </li>
                 <li data-astro-cid-hbs4ykhd="">
-                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Link">
+                  <a href="#" target="_blank" rel="noopener" data-astro-cid-hbs4ykhd="" aria-label="Instagram">
                     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" data-astro-cid-hbs4ykhd="">
                       <path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-3.2 1.7-4.8 4.9-4.9 1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z" fill="currentColor" data-astro-cid-hbs4ykhd="" />
                     </svg>
@@ -362,51 +372,51 @@ export function NewsletterIssuePage() {
             <ul className="issue-list issue-list--related" data-astro-cid-nsorbzsr="">
               <li className="issue-list__item" data-astro-cid-nsorbzsr="">
                 <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                  Dodaj konkretny przykład albo krótką historię.
+                  Jak czytać polecenia
                 </Link>
                 <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                   <time dateTime="2023-07-17T11:11:23.000Z" data-astro-cid-nsorbzsr="">
-                    1 stycznia 2025
+                    17 lipca 2023
                   </time>
                 </div>
               </li>
               <li className="issue-list__item" data-astro-cid-nsorbzsr="">
                 <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                  Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                  Zeszyt błędów
                 </Link>
                 <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                   <time dateTime="2023-07-10T09:23:28.000Z" data-astro-cid-nsorbzsr="">
-                    1 stycznia 2025
+                    10 lipca 2023
                   </time>
                 </div>
               </li>
               <li className="issue-list__item" data-astro-cid-nsorbzsr="">
                 <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                  Możesz tu podać liczby, wyniki albo opinie kursantów.
+                  Oddech przed sprawdzianem
                 </Link>
                 <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                   <time dateTime="2023-07-02T09:21:28.000Z" data-astro-cid-nsorbzsr="">
-                    1 stycznia 2025
+                    2 lipca 2023
                   </time>
                 </div>
               </li>
               <li className="issue-list__item" data-astro-cid-nsorbzsr="">
                 <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                  Dłuższy nagłówek, który opisuje tę sekcję
+                  Ciekawostki o liczbie zero
                 </Link>
                 <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                   <time dateTime="2023-06-25T09:20:17.000Z" data-astro-cid-nsorbzsr="">
-                    1 stycznia 2025
+                    25 czerwca 2023
                   </time>
                 </div>
               </li>
               <li className="issue-list__item" data-astro-cid-nsorbzsr="">
                 <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                  Tytuł wpisu albo materiału
+                  Notatki w trzech kolorach
                 </Link>
                 <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                   <time dateTime="2023-06-18T09:18:59.000Z" data-astro-cid-nsorbzsr="">
-                    1 stycznia 2025
+                    18 czerwca 2023
                   </time>
                 </div>
               </li>

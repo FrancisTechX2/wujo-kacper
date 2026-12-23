@@ -12,7 +12,7 @@ export function NewsletterPage() {
         <section className="band band--hero newsletter-hero newsletter-hero--joined" data-astro-cid-bbuw4v7n="">
           <div className="newsletter-hero__inner" data-astro-cid-bbuw4v7n="">
             <div className="newsletter-hero__art" aria-hidden="true" data-astro-cid-bbuw4v7n="">
-              <img width="791" height="1024" loading="eager" fetchPriority="high" data-astro-cid-bbuw4v7n="" alt="" src={placeholder(791, 1024, "Tu zdjęcie")} />
+              <img width="791" height="1024" loading="eager" fetchPriority="high" data-astro-cid-bbuw4v7n="" alt="" src={placeholder(791, 1024, "Tu zdjęcie", "news-1")} />
             </div>
             <div className="newsletter-hero__text" data-astro-cid-bbuw4v7n="">
               <h1 className="newsletter-hero__title" data-astro-cid-bbuw4v7n="">
@@ -43,7 +43,7 @@ export function NewsletterPage() {
                 <p className="subscribe-form__status" role="status" aria-live="polite" data-astro-cid-7u2mu3qg="" />
               </form>
               <p className="newsletter-hero__note" data-astro-cid-bbuw4v7n="">
-                {"Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda. "}
+                {"Możesz się wypisać w każdej chwili. Zapisując się, akceptujesz "}
                 <Link href="/privacy-policy/" data-astro-cid-bbuw4v7n="">
                   politykę prywatności.
                 </Link>
@@ -53,11 +53,11 @@ export function NewsletterPage() {
         </section>
         <section className="band band--hero readers" aria-labelledby="readers-title" data-astro-cid-arsedjrt="">
           <h2 className="readers__title" id="readers-title" data-astro-cid-arsedjrt="">
-            Tu
+            {"Dołącz do "}
             <span className="readers__count" data-astro-cid-arsedjrt="">
-              {" X00,000 "}
+              X00,000
             </span>
-            wpisz nagłówek sekcji
+            {" czytelników"}
           </h2>
         </section>
         <div className="reader-quotes" data-astro-cid-arsedjrt="">
@@ -885,7 +885,7 @@ export function NewsletterPage() {
           <div className="issues__head" data-astro-cid-arsedjrt="">
             <h2 className="issues__title" id="issues-title" data-astro-cid-arsedjrt="">
               <span className="issues__light" data-astro-cid-arsedjrt="">
-                Nagłówek tej sekcji
+                Najnowszy numer
               </span>
               {" "}
               <br data-astro-cid-arsedjrt="" />
@@ -934,181 +934,181 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2026" data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-11-16T07:38:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 listopada 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-10-21T07:03:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 października 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-09-13T15:27:53.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 września 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-09-06T13:22:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 września 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-08-27T07:49:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 sierpnia 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-07-03T12:24:35.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 lipca 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-06-28T15:32:11.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 czerwca 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-06-01T05:51:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 czerwca 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-05-24T07:40:19.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 maja 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-05-17T14:09:24.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 maja 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-05-11T00:47:11.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 maja 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-05-03T16:46:58.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 maja 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-04-19T13:47:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 kwietnia 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-02-22T16:21:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 lutego 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-02-15T16:17:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 lutego 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-01-18T12:30:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 stycznia 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-01-09T12:27:56.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 stycznia 2026
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2026-01-02T12:25:15.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 stycznia 2026
                 </time>
               </div>
             </li>
@@ -1116,61 +1116,61 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2025" hidden data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-11-30T12:03:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 listopada 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-11-16T12:00:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 listopada 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-11-09T11:58:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 listopada 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-10-12T11:56:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 października 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-09-08T11:54:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 września 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-08-06T11:53:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 sierpnia 2025
                 </time>
               </div>
             </li>
@@ -1180,17 +1180,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-07-27T11:50:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 lipca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-07-20T11:47:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 lipca 2025
                 </time>
               </div>
             </li>
@@ -1200,177 +1200,177 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-07-14T11:34:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 lipca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-07-06T11:23:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 lipca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-06-24T11:19:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 czerwca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-06-15T09:36:29.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 czerwca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-06-06T09:34:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 czerwca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Opisz, czego dotyczy ten fragment i komu się przyda. Dodaj konkretny przykład albo krótką historię.
+                Mnożenie przez pięć w pamięci
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-05-25T09:31:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 maja 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-05-16T09:29:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 maja 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-05-03T09:27:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 maja 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-04-13T09:17:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 kwietnia 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-04-04T09:15:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 kwietnia 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-03-28T09:13:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 marca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Dwie minuty dziennie z tabliczką
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-03-22T09:08:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 marca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-03-14T09:02:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 marca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-03-06T16:11:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 marca 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-02-28T16:06:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 lutego 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach. Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Wasze pytania z lutego
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-02-20T16:01:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 lutego 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-02-13T15:57:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 lutego 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia. Napisz, co czytelnik może zrobić od razu po lekturze.
+                Skąd się wzięło słowo „matematyka”
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-02-07T16:02:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 lutego 2025
                 </time>
               </div>
             </li>
@@ -1380,47 +1380,47 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-01-30T10:41:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 stycznia 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-01-23T10:39:29.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 stycznia 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-01-17T13:08:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 stycznia 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-01-09T10:34:50.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 stycznia 2025
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Opisz, czego dotyczy ten fragment i komu się przyda.
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2025-01-03T08:57:51.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 stycznia 2025
                 </time>
               </div>
             </li>
@@ -1428,201 +1428,201 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2024" hidden data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dodaj konkretny przykład albo krótką historię.
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-12-26T16:01:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 grudnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-12-20T15:50:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 grudnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-12-12T15:36:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 grudnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-12-05T15:11:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 grudnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-11-28T15:01:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 listopada 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-11-21T13:39:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 listopada 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-11-14T13:38:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 listopada 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze. Krótko podsumuj najważniejszą myśl.
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-11-07T13:37:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 listopada 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-11-01T13:37:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 listopada 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-10-21T13:36:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 października 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-10-13T13:36:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 października 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-10-03T13:34:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 października 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-10-01T13:34:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 października 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-09-19T13:31:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 września 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-09-12T13:30:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 września 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-09-09T13:29:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 września 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-08-29T13:27:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 sierpnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-08-22T14:58:47.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 sierpnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Opisz, czego dotyczy ten fragment i komu się przyda.
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-08-15T14:56:29.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 sierpnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Fiszki do autobusu
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-08-08T14:55:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 sierpnia 2024
                 </time>
               </div>
             </li>
@@ -1632,267 +1632,267 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-08-02T14:54:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 sierpnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-07-25T14:52:43.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 lipca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-07-18T14:50:39.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 lipca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-07-03T14:48:25.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 lipca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-06-23T14:45:46.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 czerwca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów. Ten akapit to miejsce na Twoje doświadczenia.
+                O co pytać po szkole
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-06-16T14:44:23.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 czerwca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-06-02T14:41:34.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 czerwca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-05-28T14:39:58.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 maja 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-05-20T14:38:03.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 maja 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-05-17T08:52:10.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 maja 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-05-05T08:50:32.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 maja 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-04-29T11:02:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 kwietnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-04-22T13:09:43.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 kwietnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-04-16T13:01:36.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 kwietnia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-03-25T12:59:44.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 marca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-03-19T12:19:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 marca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-03-11T12:11:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 marca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-03-03T12:07:19.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 marca 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Opisz, czego dotyczy ten fragment i komu się przyda.
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-02-25T12:03:10.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 lutego 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-02-21T16:51:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 lutego 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-02-12T16:49:44.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 lutego 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-02-05T16:48:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 lutego 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-01-28T16:45:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 stycznia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dodaj konkretny przykład albo krótką historię. Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Jak rozmawiać o szkole
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-01-21T16:44:40.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 stycznia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-01-15T14:38:15.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 stycznia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-01-08T14:36:36.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 stycznia 2024
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2024-01-01T13:15:29.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 stycznia 2024
                 </time>
               </div>
             </li>
@@ -1900,31 +1900,31 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2023" hidden data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-12-24T13:13:47.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 grudnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-12-18T13:13:05.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 grudnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-12-13T13:12:11.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 grudnia 2023
                 </time>
               </div>
             </li>
@@ -1934,127 +1934,127 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-12-08T13:11:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 grudnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-11-27T13:09:26.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 listopada 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-11-13T13:07:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 listopada 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-11-07T13:06:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 listopada 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-10-31T13:03:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 października 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-10-25T13:02:07.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 października 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-10-15T10:21:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 października 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-10-08T10:20:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 października 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-10-01T10:19:04.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 października 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-09-25T10:16:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 września 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-09-17T10:14:50.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 września 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-09-10T10:11:27.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 września 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-09-03T11:21:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 września 2023
                 </time>
               </div>
             </li>
@@ -2064,257 +2064,257 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-08-27T11:20:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 sierpnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-08-20T11:19:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 sierpnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-08-14T11:18:33.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 sierpnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-08-06T11:17:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 sierpnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-07-31T11:16:58.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 lipca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Opisz, czego dotyczy ten fragment i komu się przyda.
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-07-23T11:16:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 lipca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dodaj konkretny przykład albo krótką historię.
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-07-17T11:11:23.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 lipca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-07-10T09:23:28.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 lipca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-07-02T09:21:28.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 lipca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-06-25T09:20:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 czerwca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-06-18T09:18:59.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 czerwca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-06-12T09:16:39.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 czerwca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-06-04T09:13:41.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 czerwca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-05-28T09:50:47.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 maja 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-05-21T09:49:27.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 maja 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-05-14T10:33:26.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 maja 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-05-07T10:32:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 maja 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-04-30T10:28:24.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 kwietnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-04-23T13:48:05.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 kwietnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-04-16T13:46:18.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 kwietnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-04-09T12:00:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 kwietnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-04-03T12:00:18.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 kwietnia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-03-26T12:00:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 marca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-03-19T12:36:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 marca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-03-12T18:00:23.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 marca 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-03-06T22:00:53.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 marca 2023
                 </time>
               </div>
             </li>
@@ -2324,87 +2324,87 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-02-27T23:00:07.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 lutego 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-02-19T14:14:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 lutego 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-02-12T10:25:44.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 lutego 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-02-05T22:30:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 lutego 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-01-29T22:30:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 stycznia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-01-22T15:54:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 stycznia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-01-15T15:53:20.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 stycznia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-01-08T15:52:20.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 stycznia 2023
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2023-01-01T15:11:33.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 stycznia 2023
                 </time>
               </div>
             </li>
@@ -2416,17 +2416,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-12-25T15:51:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 grudnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-12-18T15:50:19.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 grudnia 2022
                 </time>
               </div>
             </li>
@@ -2436,77 +2436,77 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-12-11T15:49:40.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 grudnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-12-04T15:48:33.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 grudnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-11-27T14:28:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 listopada 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-11-20T14:27:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 listopada 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-11-13T14:27:15.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 listopada 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-11-06T12:12:26.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 listopada 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-10-30T14:26:28.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 października 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-10-23T14:25:24.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 października 2022
                 </time>
               </div>
             </li>
@@ -2516,77 +2516,77 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-10-16T14:24:41.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 października 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-10-09T14:21:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 października 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-10-02T14:21:27.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 października 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-09-25T14:21:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 września 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-09-18T14:19:55.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 września 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-09-04T14:19:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 września 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-08-28T14:18:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 sierpnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-08-24T10:24:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 sierpnia 2022
                 </time>
               </div>
             </li>
@@ -2596,47 +2596,47 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-08-21T14:17:49.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 sierpnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-08-14T14:15:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 sierpnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-08-10T15:23:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 sierpnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-08-07T14:14:26.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 sierpnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-31T14:13:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 lipca 2022
                 </time>
               </div>
             </li>
@@ -2646,87 +2646,87 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-27T15:28:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 lipca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-24T14:12:28.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 lipca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-17T14:11:55.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 lipca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-13T15:29:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 lipca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-10T14:11:01.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 lipca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-07-03T14:10:11.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 lipca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-29T15:37:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 czerwca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-26T14:00:45.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 czerwca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Krótko podsumuj najważniejszą myśl. Tu wpisz kilka zdań na ten temat.
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-19T13:59:35.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 czerwca 2022
                 </time>
               </div>
             </li>
@@ -2736,167 +2736,167 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-15T15:30:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 czerwca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-12T13:58:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 czerwca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-05T13:58:30.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 czerwca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-06-01T15:38:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 czerwca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-29T13:57:29.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-22T13:57:03.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz kilka zdań na ten temat. Opisz, czego dotyczy ten fragment i komu się przyda.
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-18T15:40:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-15T13:55:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-08T13:55:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-04T15:41:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-05-01T13:54:41.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 maja 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-04-24T13:51:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 kwietnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Opisz, czego dotyczy ten fragment i komu się przyda.
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-04-20T15:41:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 kwietnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-04-17T13:51:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 kwietnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-04-10T13:49:36.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 kwietnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-04-06T15:43:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 kwietnia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-04-03T13:49:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 kwietnia 2022
                 </time>
               </div>
             </li>
@@ -2906,87 +2906,87 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-03-27T13:47:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 marca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-03-23T15:44:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 marca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-03-20T13:47:11.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 marca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-03-13T13:45:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 marca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-03-09T15:45:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 marca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-03-06T13:45:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 marca 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-02-27T13:40:11.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 lutego 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-02-20T13:37:20.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 lutego 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-02-13T13:36:55.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 lutego 2022
                 </time>
               </div>
             </li>
@@ -2996,7 +2996,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-02-06T13:35:19.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 lutego 2022
                 </time>
               </div>
             </li>
@@ -3006,37 +3006,37 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-01-30T13:32:56.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 stycznia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-01-23T13:32:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 stycznia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-01-16T13:30:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 stycznia 2022
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-01-09T13:30:07.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 stycznia 2022
                 </time>
               </div>
             </li>
@@ -3046,7 +3046,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2022-01-02T13:29:23.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 stycznia 2022
                 </time>
               </div>
             </li>
@@ -3058,17 +3058,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-12-27T13:28:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 grudnia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-12-13T13:27:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 grudnia 2021
                 </time>
               </div>
             </li>
@@ -3078,17 +3078,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-12-05T13:25:58.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 grudnia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-11-28T13:25:27.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 listopada 2021
                 </time>
               </div>
             </li>
@@ -3098,7 +3098,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-11-21T13:24:47.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 listopada 2021
                 </time>
               </div>
             </li>
@@ -3108,37 +3108,37 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-11-14T13:23:32.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 listopada 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-11-07T13:23:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 listopada 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-10-17T13:21:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 października 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dodaj konkretny przykład albo krótką historię.
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-10-10T13:20:20.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 października 2021
                 </time>
               </div>
             </li>
@@ -3148,67 +3148,67 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-09-26T13:17:50.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 września 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-08-29T13:16:32.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 sierpnia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-08-22T13:15:45.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 sierpnia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-07-12T13:14:55.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 lipca 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-06-06T13:14:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 czerwca 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-05-30T13:13:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 maja 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-05-17T13:11:18.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 maja 2021
                 </time>
               </div>
             </li>
@@ -3218,17 +3218,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-05-10T13:03:21.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 maja 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-05-02T13:01:56.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 maja 2021
                 </time>
               </div>
             </li>
@@ -3238,87 +3238,87 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-03-28T12:59:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 marca 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-03-21T12:59:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 marca 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-03-01T12:57:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 marca 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-02-21T12:55:48.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 lutego 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-01-31T12:37:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 stycznia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-01-24T12:36:19.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 stycznia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-01-17T12:35:26.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 stycznia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-01-10T12:34:44.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 stycznia 2021
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2021-01-03T12:33:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 stycznia 2021
                 </time>
               </div>
             </li>
@@ -3326,51 +3326,51 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2020" hidden data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-12-27T12:31:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 grudnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-12-20T12:30:51.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 grudnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-11-23T12:30:18.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 listopada 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-11-08T12:28:45.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 listopada 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-10-25T12:27:47.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 października 2020
                 </time>
               </div>
             </li>
@@ -3380,87 +3380,87 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-10-11T12:26:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 października 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-10-04T12:25:38.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 października 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-09-21T12:24:59.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 września 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-09-13T12:24:15.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 września 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-09-07T12:23:23.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 września 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-08-31T12:18:51.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 sierpnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-08-23T12:18:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 sierpnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-08-17T12:17:27.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 sierpnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-08-09T12:16:39.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 sierpnia 2020
                 </time>
               </div>
             </li>
@@ -3470,57 +3470,57 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-08-03T12:15:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 sierpnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-07-26T12:14:36.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 lipca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-07-20T12:13:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 lipca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-07-05T12:11:50.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 lipca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-06-28T12:10:49.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 czerwca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-06-22T12:09:46.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 czerwca 2020
                 </time>
               </div>
             </li>
@@ -3530,17 +3530,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-06-15T12:08:27.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 czerwca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-06-08T12:07:36.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 czerwca 2020
                 </time>
               </div>
             </li>
@@ -3550,17 +3550,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-05-31T12:06:21.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 maja 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-05-24T12:05:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 maja 2020
                 </time>
               </div>
             </li>
@@ -3570,7 +3570,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-05-18T12:03:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 maja 2020
                 </time>
               </div>
             </li>
@@ -3580,47 +3580,47 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-05-11T12:02:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 maja 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-05-04T11:56:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 maja 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Wyjaśnij to prostymi słowami, tak jak na zajęciach.
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-04-27T11:55:41.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 kwietnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-04-19T11:54:32.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 kwietnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-04-12T11:53:50.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 kwietnia 2020
                 </time>
               </div>
             </li>
@@ -3630,117 +3630,117 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-04-05T11:52:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 kwietnia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-03-29T11:51:51.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 marca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Możesz tu podać liczby, wyniki albo opinie kursantów.
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-03-23T11:51:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 marca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-03-15T11:50:28.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 marca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-03-08T11:49:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 marca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-03-02T11:49:02.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 marca 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-02-24T11:43:43.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 lutego 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-02-16T11:43:02.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 lutego 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-02-09T11:42:31.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 lutego 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-02-03T11:41:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 lutego 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-01-26T11:41:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 stycznia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-01-20T11:40:28.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 stycznia 2020
                 </time>
               </div>
             </li>
@@ -3750,17 +3750,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-01-13T11:39:59.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 stycznia 2020
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2020-01-06T11:39:24.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 stycznia 2020
                 </time>
               </div>
             </li>
@@ -3768,41 +3768,41 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2019" hidden data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-12-29T11:28:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 grudnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-12-22T11:27:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 grudnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-12-15T11:27:05.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 grudnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-12-09T11:26:34.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 grudnia 2019
                 </time>
               </div>
             </li>
@@ -3812,17 +3812,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-12-01T11:26:03.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 grudnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-11-25T11:25:33.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 listopada 2019
                 </time>
               </div>
             </li>
@@ -3832,27 +3832,27 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-11-17T11:25:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 listopada 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-11-10T11:23:40.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 listopada 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-11-04T11:23:02.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 listopada 2019
                 </time>
               </div>
             </li>
@@ -3862,7 +3862,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-10-28T11:22:26.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 października 2019
                 </time>
               </div>
             </li>
@@ -3872,7 +3872,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-10-20T11:21:55.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 października 2019
                 </time>
               </div>
             </li>
@@ -3882,17 +3882,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-10-13T11:21:14.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 października 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-10-06T11:20:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 października 2019
                 </time>
               </div>
             </li>
@@ -3902,67 +3902,67 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-09-29T11:18:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 września 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-09-23T11:17:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 września 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-09-15T11:17:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 września 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-09-08T11:16:34.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 września 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Ten akapit to miejsce na Twoje doświadczenia.
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-09-01T11:15:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 września 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-08-26T11:14:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 sierpnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-08-19T11:13:44.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 sierpnia 2019
                 </time>
               </div>
             </li>
@@ -3972,47 +3972,47 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-08-11T11:10:47.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 sierpnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-08-05T11:06:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 sierpnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-07-28T11:06:04.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 lipca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-07-21T11:04:39.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 lipca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-07-14T11:04:04.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 lipca 2019
                 </time>
               </div>
             </li>
@@ -4022,177 +4022,177 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-07-07T11:03:34.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 lipca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-06-30T11:02:48.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 czerwca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-06-23T11:02:07.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 czerwca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-06-16T11:01:23.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 czerwca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-06-09T11:00:53.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 czerwca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-06-03T11:00:21.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 czerwca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-05-26T10:57:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 maja 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-05-19T10:57:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  19 maja 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-05-12T10:55:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 maja 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-05-05T10:54:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 maja 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-04-28T10:53:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 kwietnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-04-21T10:52:30.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 kwietnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-04-14T10:51:53.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 kwietnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-04-07T10:50:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 kwietnia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-03-31T10:48:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  31 marca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-03-24T10:48:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 marca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-03-17T10:47:44.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 marca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-03-10T10:47:17.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 marca 2019
                 </time>
               </div>
             </li>
@@ -4202,17 +4202,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-03-03T10:46:46.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 marca 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-02-24T16:55:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  24 lutego 2019
                 </time>
               </div>
             </li>
@@ -4222,17 +4222,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-02-17T16:55:25.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 lutego 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Napisz, co czytelnik może zrobić od razu po lekturze.
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-02-10T16:54:54.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 lutego 2019
                 </time>
               </div>
             </li>
@@ -4242,37 +4242,37 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-02-03T16:53:08.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 lutego 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-01-27T16:52:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 stycznia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-01-20T16:51:49.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 stycznia 2019
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-01-13T16:50:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 stycznia 2019
                 </time>
               </div>
             </li>
@@ -4282,7 +4282,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2019-01-06T16:50:04.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 stycznia 2019
                 </time>
               </div>
             </li>
@@ -4290,21 +4290,21 @@ export function NewsletterPage() {
           <ul className="issue-list issue-list--index" data-list="2018" hidden data-astro-cid-arsedjrt="true" data-astro-cid-nsorbzsr="">
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-12-30T16:36:30.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 grudnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-12-23T16:35:59.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 grudnia 2018
                 </time>
               </div>
             </li>
@@ -4314,27 +4314,27 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-12-16T16:35:06.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 grudnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-12-09T16:34:39.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 grudnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-12-02T16:34:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 grudnia 2018
                 </time>
               </div>
             </li>
@@ -4344,97 +4344,97 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-11-25T16:32:57.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 listopada 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-11-18T16:32:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  18 listopada 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-11-11T16:31:46.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  11 listopada 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-11-04T16:31:19.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  4 listopada 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Oddech przed sprawdzianem
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-10-28T16:29:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  28 października 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Ciekawostki o liczbie zero
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-10-21T16:28:37.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  21 października 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Notatki w trzech kolorach
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-10-14T16:26:35.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  14 października 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Mapa myśli w praktyce
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-10-07T16:25:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  7 października 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Wypracowanie bez pustej kartki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-09-30T16:24:40.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  30 września 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Telefon w drugim pokoju
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-09-23T16:24:05.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  23 września 2018
                 </time>
               </div>
             </li>
@@ -4444,7 +4444,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-09-16T16:23:07.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 września 2018
                 </time>
               </div>
             </li>
@@ -4454,7 +4454,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-09-09T16:22:13.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  9 września 2018
                 </time>
               </div>
             </li>
@@ -4464,107 +4464,107 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-09-02T16:21:22.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  2 września 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Geometria w kuchni
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-08-26T16:20:48.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  26 sierpnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zadać pytanie na lekcji
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-08-20T16:15:58.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 sierpnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Motywacja z małych kroków
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-08-12T16:15:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  12 sierpnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Trzy triki na tabliczkę mnożenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-08-05T16:13:12.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  5 sierpnia 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Ułamki na pizzy
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-07-29T16:12:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 lipca 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Jak zacząć, kiedy nie chce się zacząć
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-07-22T16:11:35.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  22 lipca 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tu wpisz nagłówek sekcji
+                Fiszki: najtańsze narzędzie do nauki
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-07-16T16:11:05.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  16 lipca 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Plan powtórek na ferie
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-07-08T16:10:01.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  8 lipca 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Dlaczego warto się mylić
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-07-01T16:09:00.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  1 lipca 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Procenty na wyprzedaży
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-06-25T16:07:34.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  25 czerwca 2018
                 </time>
               </div>
             </li>
@@ -4574,7 +4574,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-06-17T16:06:49.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  17 czerwca 2018
                 </time>
               </div>
             </li>
@@ -4584,17 +4584,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-06-10T16:05:42.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  10 czerwca 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Dłuższy nagłówek, który opisuje tę sekcję
+                Pięć minut dziennie z językiem obcym
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-06-03T16:05:03.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  3 czerwca 2018
                 </time>
               </div>
             </li>
@@ -4604,17 +4604,17 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-05-27T14:58:52.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  27 maja 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Sen to też nauka
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-05-20T14:56:10.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  20 maja 2018
                 </time>
               </div>
             </li>
@@ -4624,27 +4624,27 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-05-13T14:52:50.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  13 maja 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Nagłówek tej sekcji
+                Jak czytać polecenia
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-05-06T14:52:09.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  6 maja 2018
                 </time>
               </div>
             </li>
             <li className="issue-list__item" data-astro-cid-nsorbzsr="">
               <Link href="/newsletter/example/" data-astro-cid-nsorbzsr="">
-                Tytuł wpisu albo materiału
+                Zeszyt błędów
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-04-29T14:51:29.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  29 kwietnia 2018
                 </time>
               </div>
             </li>
@@ -4654,7 +4654,7 @@ export function NewsletterPage() {
               </Link>
               <div className="issue-list__date" data-astro-cid-nsorbzsr="">
                 <time dateTime="2018-04-15T14:22:36.000Z" data-astro-cid-nsorbzsr="">
-                  1 stycznia 2025
+                  15 kwietnia 2018
                 </time>
               </div>
             </li>

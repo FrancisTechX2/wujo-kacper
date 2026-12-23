@@ -1,23 +1,30 @@
-import { Inter, Nunito_Sans } from "next/font/google";
+import { Besley, Inter, Source_Serif_4 } from "next/font/google";
 
-// Brand fonts from the brief: Nunito Sans for headings, Inter for body text.
-// Both are free (SIL Open Font License). next/font downloads them at build time
+// Three roles (see DESIGN_RULES.md): Besley for headings, Source Serif for
+// reading text, Inter for buttons, menus, forms and other small interface text.
+// All are free (SIL Open Font License). next/font downloads them at build time
 // and serves them from this site, so no request goes to Google.
+const besley = Besley({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "700"],
+  variable: "--font-besley",
+  display: "swap",
+});
+
+// Only 400 and 600 are loaded, so text set at 500 renders as regular.
+const sourceSerif = Source_Serif_4({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-source-serif",
+  display: "swap",
+});
+
 const inter = Inter({
   subsets: ["latin", "latin-ext"],
-  style: ["normal", "italic"],
   variable: "--font-inter",
   display: "swap",
 });
 
-// Only the ExtraBold (800) weight is loaded, as the brief asks, so every
-// heading renders ExtraBold whatever weight its CSS rule requests.
-const nunitoSans = Nunito_Sans({
-  subsets: ["latin", "latin-ext"],
-  weight: "800",
-  variable: "--font-nunito-sans",
-  display: "swap",
-});
-
-/** Class names that define --font-inter and --font-nunito-sans. Put them on <html>. */
-export const fontVariables = `${inter.variable} ${nunitoSans.variable}`;
+/** Class names that define the three font variables. Put them on <html>. */
+export const fontVariables = `${besley.variable} ${sourceSerif.variable} ${inter.variable}`;

@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
+import { setBackgroundInert } from "@/lib/inert";
 
 /**
  * Interactive behaviour for the subpages (menus, carousels, filters, forms, cookie
@@ -26,6 +27,7 @@ const setupNav: Setup = (signal) => {
   const setMega = (open: boolean) => megaToggle?.setAttribute("aria-expanded", String(open));
   const setNav = (open: boolean) => {
     if (!nav || !openBtn) return;
+    setBackgroundInert(open);
     nav.classList.toggle("is-open", open);
     document.documentElement.classList.toggle("nav-open", open);
     openBtn.setAttribute("aria-expanded", String(open));
@@ -65,24 +67,22 @@ const setupNav: Setup = (signal) => {
     }
   }, { signal });
   desktop.addEventListener("change", () => setNav(false), { signal });
-  signal.addEventListener("abort", () => document.documentElement.classList.remove("nav-open"));
+  signal.addEventListener("abort", () => {
+    document.documentElement.classList.remove("nav-open");
+    setBackgroundInert(false);
+  });
 };
 
-/** Carousels: prev/next snap to the neighbouring centred card; start on card 2. */
+/** Carousels: prev/next snap to the neighbouring card, lined up with the page's left margin. */
 const setupCarousels: Setup = (signal) => {
   document.querySelectorAll<HTMLElement>("[data-carousel]").forEach((carousel) => {
     const track = carousel.querySelector<HTMLElement>("[data-track]");
     if (!track) return;
     const positions = () => {
       const max = track.scrollWidth - track.clientWidth;
-      const origin = track.getBoundingClientRect().left - track.scrollLeft;
       const items = Array.from(track.children);
-      return items.map((item, i) => {
-        if (i === 0) return 0;
-        if (i === items.length - 1) return max;
-        const rect = item.getBoundingClientRect();
-        return Math.min(max, Math.max(0, rect.left - origin + rect.width / 2 - track.clientWidth / 2));
-      });
+      const first = items[0]?.getBoundingClientRect().left ?? 0;
+      return items.map((item) => Math.min(max, item.getBoundingClientRect().left - first));
     };
     const nearest = (list: number[]) =>
       list.reduce((best, p, i) => (Math.abs(p - track.scrollLeft) < Math.abs(list[best] - track.scrollLeft) ? i : best), 0);
@@ -92,10 +92,18 @@ const setupCarousels: Setup = (signal) => {
       const next = Math.min(list.length - 1, Math.max(0, nearest(list) + dir));
       track.scrollTo({ left: list[next], behavior: "smooth" });
     };
-    carousel.querySelector("[data-prev]")?.addEventListener("click", () => step(-1), { signal });
-    carousel.querySelector("[data-next]")?.addEventListener("click", () => step(1), { signal });
-    const initial = positions();
-    if (initial.length > 2 && track.scrollLeft === 0) track.scrollTo({ left: initial[1], behavior: "instant" });
+    const prev = carousel.querySelector("[data-prev]");
+    const next = carousel.querySelector("[data-next]");
+    // The arrow that has nowhere to go looks and reads as unavailable.
+    const updateEnds = () => {
+      prev?.setAttribute("aria-disabled", String(track.scrollLeft <= 1));
+      next?.setAttribute("aria-disabled", String(track.scrollLeft >= track.scrollWidth - track.clientWidth - 1));
+    };
+    prev?.addEventListener("click", () => step(-1), { signal });
+    next?.addEventListener("click", () => step(1), { signal });
+    track.addEventListener("scroll", updateEnds, { signal, passive: true });
+    window.addEventListener("resize", updateEnds, { signal });
+    updateEnds();
   });
 };
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { fontVariables } from "@/lib/fonts";
 import { Behaviors } from "@/components/subpages/Behaviors";
+import "@/styles/foundation.css";
 import "@/components/subpages/subpages.css";
 
 // Root layout for the subpages. It is separate from the homepage's (site) layout
